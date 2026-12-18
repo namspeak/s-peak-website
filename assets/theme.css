@@ -1,0 +1,736 @@
+/* ==========================================================================
+   S-PEAK theme layer: orange + teal/green (matches DARE TO S-PEAK K11 v2 and
+   Speaking Đời Thường designs, Dec 2026). Loaded LAST on every page, after
+   styles.css / profile.css / testimonials.css. Remove this file to roll back.
+   Orange-red stays the main accent (primary buttons, keywords); teal is the
+   secondary accent; green is for ticks and the teal→green gradient.
+   ========================================================================== */
+
+:root {
+  --orange: #ff8a35;
+  --red: #ff2b1e;
+  --gradient: linear-gradient(135deg, var(--orange), var(--red));
+
+  --teal: #10a89a;
+  --teal-deep: #0e8a7d;
+  --teal-ink: #084740;
+  --teal-light: #3fb8a9;
+  --teal-text: #0b7166;
+  --green: #26b060;
+  --mint: #c8eedc;
+  --mint-soft: #e8f6ef;
+  --gradient-green: linear-gradient(90deg, var(--teal), var(--green));
+  --stripe: linear-gradient(90deg, var(--teal) 0%, var(--green) 38%, var(--orange) 62%, var(--red) 100%);
+
+  /* Small accent text used to be orange-deep; it is teal now */
+  --orange-deep: var(--teal-text);
+
+  --ink: #0d0d0d;
+  --ink-soft: #1d2321;
+  --dark: #0d0d0d;
+  --dark-2: #151918;
+  --paper: #f7f5f2;
+  --paper-2: #efede8;
+  --muted: #5d6562;
+  --line: rgba(13, 13, 13, .1);
+  --line-dark: rgba(247, 245, 242, .14);
+  --shadow: 0 14px 36px rgba(8, 71, 64, .08);
+  --shadow-strong: 0 24px 70px rgba(8, 71, 64, .16);
+
+  --dots-dark: radial-gradient(rgba(247, 245, 242, .07) 1px, transparent 1.6px) 0 0 / 22px 22px;
+  --dots-light: radial-gradient(rgba(8, 71, 64, .07) 1px, transparent 1.6px) 0 0 / 22px 22px;
+  --glow-dark:
+    radial-gradient(ellipse 60% 70% at 8% 0%, rgba(16, 168, 154, .34), transparent 70%),
+    radial-gradient(ellipse 55% 65% at 96% 100%, rgba(255, 138, 53, .3), rgba(255, 43, 30, .08) 45%, transparent 72%);
+  --display: Anton, "Plus Jakarta Sans", Impact, sans-serif;
+}
+
+::selection {
+  background: rgba(16, 168, 154, .26);
+}
+
+:focus-visible {
+  outline-color: var(--teal);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Display type: Anton, uppercase, roomy line-height so Vietnamese marks never touch */
+h1,
+h2,
+.profile-main h1,
+.profile-main h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: .004em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2.7rem, 5.4vw, 5.2rem);
+}
+
+h2 {
+  font-size: clamp(2.15rem, 4.1vw, 4rem);
+}
+
+.hero h1 {
+  line-height: 1.18;
+}
+
+h3 {
+  letter-spacing: -.03em;
+}
+
+.gradient-text,
+.t-hero-title span:last-child {
+  color: var(--red);
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-green {
+  color: var(--teal);
+  background: var(--gradient-green);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero h1 .text-green {
+  display: block;
+}
+
+/* Eyebrows: teal kicker with a teal→green bar, boxed ones become K11 pills */
+.eyebrow,
+.t-main .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--teal-text);
+}
+
+.eyebrow:not(.eyebrow--boxed)::before {
+  display: inline-block;
+  width: 26px;
+  height: 4px;
+  flex: 0 0 auto;
+  border-radius: 2px;
+  background: var(--gradient-green);
+  content: "";
+}
+
+.eyebrow--boxed {
+  padding: 7px 14px;
+  border: 2px solid var(--mint);
+  border-radius: 999px;
+  background: var(--teal);
+  color: #f7f5f2;
+  letter-spacing: .1em;
+}
+
+.section--ink .eyebrow,
+.final-cta .eyebrow,
+.t-main .section--ink .eyebrow,
+.t-main .final-cta .eyebrow,
+.path-card--dark .eyebrow,
+.resource-library .eyebrow {
+  color: var(--mint);
+}
+
+/* Buttons and links */
+.button--primary {
+  box-shadow: 0 10px 24px rgba(255, 90, 30, .22);
+}
+
+.button--text {
+  border-bottom-color: rgba(16, 168, 154, .55);
+}
+
+.button--text:hover {
+  color: var(--teal-text);
+}
+
+.button--outline-ink:hover {
+  border-color: rgba(16, 168, 154, .55);
+  color: var(--teal-text);
+}
+
+.button--outline-light:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+/* Header */
+.site-header.is-scrolled,
+.site-header.is-menu-open,
+.site-header--subpage {
+  background: rgba(247, 245, 242, .92);
+  box-shadow: 0 8px 30px rgba(8, 71, 64, .06);
+}
+
+.primary-navigation a:hover,
+.primary-navigation a:focus-visible {
+  color: var(--teal-text);
+}
+
+.primary-navigation a[aria-current="page"] {
+  color: var(--teal-text);
+}
+
+.primary-navigation a[aria-current="page"]::after {
+  background: var(--gradient-green);
+}
+
+.header-cta {
+  background: var(--teal-deep);
+}
+
+.header-cta:hover {
+  background: var(--teal-ink);
+}
+
+.lang-switch button[aria-pressed="true"] {
+  background: var(--teal-deep);
+}
+
+@media (max-width: 1120px) {
+  .site-header--subpage,
+  .site-header--subpage.is-scrolled,
+  .site-header--subpage.is-menu-open {
+    background: rgba(247, 245, 242, .98);
+  }
+
+  .site-header--subpage .primary-navigation {
+    background: var(--paper);
+  }
+}
+
+/* Light heroes: ivory dot grid with a teal glow left and an orange glow right */
+.hero,
+.profile-hero {
+  background:
+    radial-gradient(ellipse 46% 40% at 6% 18%, rgba(16, 168, 154, .16), transparent 70%),
+    radial-gradient(ellipse 46% 40% at 96% 70%, rgba(255, 138, 53, .16), transparent 72%),
+    var(--dots-light),
+    linear-gradient(160deg, var(--paper), var(--paper-2));
+}
+
+.hero::before,
+.profile-hero::before,
+.ecosystem-shell::before,
+.profile-credentials-ledger::before,
+.t-hero-quote::before {
+  height: 5px;
+  background: var(--stripe);
+}
+
+.hero-image-wrap figcaption span:not(:last-child)::after {
+  color: var(--teal-light);
+}
+
+.hero-orbit-note {
+  background: var(--teal);
+  border-color: var(--mint);
+  box-shadow: 0 18px 40px rgba(8, 71, 64, .28);
+}
+
+.hero-orbit-note > span {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 3rem;
+  letter-spacing: 0;
+}
+
+/* Deep teal pages (K11 inner pages): homepage "why", profile method */
+.section--ink {
+  background:
+    radial-gradient(ellipse 55% 60% at 100% 0%, rgba(255, 138, 53, .16), transparent 70%),
+    var(--dots-dark),
+    linear-gradient(160deg, var(--teal-deep) 0%, var(--teal-ink) 78%);
+  color: #f7f5f2;
+}
+
+.section--ink .statement-lead,
+.section--ink .principle-list p {
+  color: rgba(247, 245, 242, .78);
+}
+
+.section--ink .principle-list,
+.section--ink .principle-list li {
+  border-color: rgba(200, 238, 220, .2);
+}
+
+.principle-list > li > span {
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gradient);
+  color: #fff;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.profile-method-media {
+  border-color: rgba(200, 238, 220, .25);
+}
+
+/* Dark covers: near-black with teal + orange glow and dot grid */
+.final-cta,
+.t-partners,
+.resource-library,
+.path-card--dark {
+  background: var(--glow-dark), var(--dots-dark), var(--dark);
+}
+
+.final-cta {
+  border-bottom: 5px solid transparent;
+  border-image: var(--stripe) 1;
+}
+
+.final-cta::after {
+  border-color: rgba(63, 184, 169, .3);
+}
+
+.profile-metrics,
+.t-report-score {
+  background:
+    radial-gradient(ellipse 50% 90% at 0% 0%, rgba(16, 168, 154, .32), transparent 72%),
+    radial-gradient(ellipse 45% 90% at 100% 100%, rgba(255, 138, 53, .26), transparent 72%),
+    var(--dark);
+}
+
+.profile-metric-value,
+.t-report-score strong,
+.path-number,
+.t-coach-result {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: .005em;
+}
+
+.profile-metric-value em,
+.t-report-score strong em {
+  color: var(--orange);
+}
+
+.profile-metric-cell:nth-child(even) .profile-metric-value em {
+  color: var(--teal-light);
+}
+
+.site-footer {
+  position: relative;
+  border-top: 0;
+  background: var(--glow-dark), var(--dark);
+}
+
+.site-footer::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 4px;
+  background: var(--stripe);
+  content: "";
+}
+
+.footer-grid nav a:hover,
+.footer-contact a:hover {
+  color: var(--mint);
+}
+
+/* Homepage: ecosystem map */
+.ecosystem-section {
+  background:
+    radial-gradient(circle at 50% 58%, rgba(16, 168, 154, .12), transparent 36%),
+    var(--dots-light),
+    linear-gradient(160deg, var(--paper), var(--paper-2));
+}
+
+.ecosystem-orbit,
+.ecosystem-orbit::before {
+  border-color: rgba(16, 168, 154, .32);
+}
+
+.ecosystem-core {
+  box-shadow: 0 18px 38px rgba(8, 71, 64, .22), 0 0 0 6px rgba(200, 238, 220, .55);
+}
+
+.ecosystem-line {
+  background: rgba(16, 168, 154, .3);
+}
+
+.ecosystem-line.is-active {
+  background: var(--gradient-green);
+  box-shadow: 0 0 14px rgba(16, 168, 154, .45);
+}
+
+.ecosystem-hint > span:first-child {
+  background: var(--gradient-green);
+  box-shadow: 0 0 0 5px rgba(16, 168, 154, .14);
+}
+
+.program-node:hover,
+.program-node:focus-visible,
+.program-node.is-active {
+  border-color: rgba(16, 168, 154, .45);
+  box-shadow: 0 14px 36px rgba(8, 71, 64, .14), 0 0 0 4px rgba(16, 168, 154, .12);
+}
+
+.program-flyout {
+  border-color: rgba(16, 168, 154, .35);
+}
+
+.flyout-close:hover {
+  border-color: var(--teal);
+  color: var(--teal-text);
+}
+
+.ecosystem-support {
+  background: var(--teal-ink);
+}
+
+.ecosystem-support a:hover,
+.ecosystem-support a:focus-visible {
+  background: rgba(200, 238, 220, .08);
+  color: var(--mint);
+}
+
+.ecosystem-support span {
+  color: var(--orange);
+}
+
+/* Homepage: continuity, resources, about, gallery */
+.continuity-section,
+.about-section {
+  background: var(--white);
+}
+
+.path-card--light {
+  border: 1px solid rgba(16, 168, 154, .26);
+  background: var(--dots-light), linear-gradient(135deg, #f3faf6, var(--mint-soft));
+}
+
+.path-card--light .path-number {
+  color: var(--teal);
+  opacity: .32;
+}
+
+.path-card--dark .path-number {
+  color: var(--orange);
+  opacity: .45;
+}
+
+.path-card--dark > a,
+.resource-library > a {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+.resources-section {
+  background: var(--dots-light), linear-gradient(160deg, var(--paper), var(--paper-2));
+}
+
+.resource-library li span {
+  color: var(--orange);
+}
+
+.book-cover {
+  transform: none;
+}
+
+.about-image::after,
+.profile-portrait-frame::after {
+  height: 5px;
+  background: var(--stripe);
+}
+
+.about-role {
+  color: var(--teal-text);
+}
+
+.gallery-section {
+  background: var(--paper);
+}
+
+.gallery-head em {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-style: normal;
+}
+
+/* About page */
+.profile-roles {
+  color: var(--teal-text);
+}
+
+.profile-lang-inline:hover {
+  border-color: rgba(16, 168, 154, .45);
+  color: var(--teal-text);
+}
+
+.profile-highlight-note {
+  border-left-color: var(--teal);
+  background: var(--mint-soft);
+}
+
+.profile-credentials-ledger {
+  border-color: rgba(16, 168, 154, .26);
+  background: var(--dots-light), linear-gradient(145deg, var(--paper), #eef5f1);
+}
+
+.profile-capability-section,
+.profile-ecosystem-bridge {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(16, 168, 154, .1), transparent 38%),
+    var(--dots-light),
+    linear-gradient(160deg, var(--paper), var(--paper-2));
+}
+
+.expertise-item--lead {
+  border-color: rgba(16, 168, 154, .3);
+  background: linear-gradient(135deg, #ffffff, var(--mint-soft));
+}
+
+.experience-org a {
+  border-bottom-color: rgba(16, 168, 154, .45);
+}
+
+.clients-table thead {
+  background: var(--teal-ink);
+}
+
+.clients-table tbody tr:hover {
+  background: rgba(232, 246, 239, .7);
+}
+
+.filter-chip:hover {
+  border-color: rgba(16, 168, 154, .45);
+  color: var(--teal-text);
+}
+
+.filter-chip[aria-pressed="true"] {
+  border-color: var(--teal-deep);
+  background: var(--teal-deep);
+}
+
+.clients-search-input:focus-visible {
+  outline-color: var(--teal);
+}
+
+.bridge-program-link:hover {
+  border-color: rgba(16, 168, 154, .45);
+}
+
+.bridge-book-card img {
+  transform: none;
+}
+
+/* Testimonials page */
+.t-jumpnav {
+  background: rgba(247, 245, 242, .95);
+}
+
+.t-jumpnav a:hover {
+  border-color: rgba(16, 168, 154, .45);
+  color: var(--teal-text);
+}
+
+.t-jumpnav a.is-active {
+  border-color: var(--teal-deep);
+  background: var(--teal-deep);
+}
+
+.t-jumpnav a span,
+.t-jumpnav a.is-active span {
+  color: var(--mint);
+}
+
+.t-jumpnav a:not(.is-active) span {
+  color: var(--teal-text);
+}
+
+.t-hero-quote {
+  border-color: rgba(16, 168, 154, .26);
+}
+
+.t-hero-quote-mark {
+  background: var(--gradient-green);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.t-partner {
+  border-color: rgba(200, 238, 220, .14);
+  background: rgba(21, 25, 24, .86);
+}
+
+.t-partner-tag,
+.t-partner-body .t-lang-label,
+.t-more-toggle {
+  color: var(--teal-light);
+}
+
+.t-more-toggle:hover {
+  color: var(--mint);
+}
+
+.t-partner-note {
+  border-left-color: var(--teal);
+  background: rgba(16, 168, 154, .1);
+}
+
+.t-person a {
+  border-bottom-color: rgba(63, 184, 169, .5);
+  color: var(--teal-light);
+}
+
+.t-partner-body [data-clamp]::after {
+  background: linear-gradient(180deg, rgba(21, 25, 24, 0), rgb(21, 25, 24));
+}
+
+.t-reports,
+.t-coaching {
+  background: var(--white);
+}
+
+.t-report {
+  background: linear-gradient(145deg, #ffffff, #f6faf8);
+}
+
+.t-report-date {
+  background: var(--mint-soft);
+  color: var(--teal-text);
+}
+
+.score-row:has([data-i18n="lblFacilitator"]) .score-fill {
+  background: var(--gradient-green);
+}
+
+.t-highlights li::before {
+  background: var(--gradient-green);
+}
+
+.t-quote-chips li {
+  border-color: rgba(16, 168, 154, .3);
+  background: var(--mint-soft);
+  color: var(--teal-text);
+}
+
+.t-detail summary::after {
+  border-color: rgba(16, 168, 154, .35);
+  color: var(--teal-text);
+}
+
+.t-detail summary:hover {
+  color: var(--teal-text);
+}
+
+.t-growth-bar {
+  background: var(--gradient-green);
+}
+
+.t-speak {
+  background:
+    radial-gradient(circle at 10% 16%, rgba(16, 168, 154, .12), transparent 36%),
+    var(--dots-light),
+    linear-gradient(160deg, var(--paper), var(--paper-2));
+}
+
+.t-video-play::before {
+  background: var(--gradient);
+}
+
+.t-video-frame--drive {
+  background:
+    radial-gradient(circle at 25% 20%, rgba(16, 168, 154, .45), transparent 58%),
+    radial-gradient(circle at 90% 100%, rgba(255, 138, 53, .3), transparent 55%),
+    var(--dark);
+}
+
+.t-post figcaption a,
+.t-podcast span,
+.t-coach-since,
+.t-coach-actions a,
+.t-coach-actions button {
+  color: var(--teal-text);
+}
+
+.t-coach-actions a,
+.t-coach-actions button {
+  border-bottom-color: rgba(16, 168, 154, .45);
+}
+
+.t-podcast:hover {
+  border-color: rgba(16, 168, 154, .45);
+}
+
+.t-coach {
+  background: linear-gradient(145deg, #ffffff, #f6faf8);
+}
+
+.t-lightbox-bar a {
+  color: var(--teal-light);
+}
+
+@media print {
+  .section--ink,
+  .final-cta,
+  .t-partners {
+    background: #fff !important;
+    color: #0d0d0d !important;
+  }
+}
+
+/* Large card titles follow the display style */
+.path-card h3,
+.resource-library h3,
+.program-flyout h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: .004em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.path-card h3 {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+}
+
+.resource-library h3 {
+  font-size: clamp(1.9rem, 2.9vw, 2.7rem);
+}
+
+.program-flyout h3 {
+  font-size: 1.6rem;
+}
+
+/* Testimonials hero: green line block above the orange line block */
+.t-hero-title {
+  max-width: 17ch;
+}
+
+.t-hero-title span {
+  display: block;
+}
+
+/* Profile: activity photo section */
+.profile-activity-section {
+  background: var(--glow-dark), var(--dots-dark), var(--dark);
+}
+
+.profile-activity-section .eyebrow {
+  color: var(--mint);
+}
