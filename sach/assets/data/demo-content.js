@@ -1,48 +1,117 @@
-window.BOOK_DEMO = {
-  title: 'S-PEAK! Biến chuyên môn thành sức ảnh hưởng',
-  sampleTitle: 'Từ chuyên môn đến một bài nói có chủ đích',
-  notice: 'Nội dung DEMO để trải nghiệm giao diện đọc thử. Đây không phải trích đoạn nguyên bản hay nội dung đã được tác giả duyệt từ cuốn sách.',
-  chapters: [
-    { number: '01', title: 'Chuyên môn của bạn tạo ra giá trị gì?', description: 'Minh họa cách bắt đầu từ điều bạn hiểu sâu và tình huống người nghe cần giải quyết.' },
-    { number: '02', title: 'Bắt đầu từ người nghe', description: 'Minh họa các câu hỏi về bối cảnh, nhu cầu và điều người nghe đang quan tâm.' },
-    { number: '03', title: 'Chọn một thông điệp trung tâm', description: 'Minh họa cách giữ bài nói tập trung quanh một ý chính có thể diễn đạt rõ ràng.' },
-    { number: '04', title: 'Sắp xếp một bài nói có cấu trúc', description: 'Minh họa cách kết nối mở đầu, nội dung, ví dụ và phần kết.' },
-    { number: '05', title: 'Đưa trải nghiệm thật vào câu chuyện', description: 'Minh họa cách dùng tình huống và góc nhìn chuyên môn để làm rõ thông điệp.' },
-    { number: '06', title: 'Chuẩn bị cho lần chia sẻ tiếp theo', description: 'Minh họa các câu hỏi tự rà soát trước khi trình bày với khách hàng hoặc đội ngũ.' }
+/* Nội dung lấy từ bản thảo S-PEAK! (Bản thảo 1). Mục lục và đoạn trích có thể điều chỉnh khi xuất bản. */
+window.SPEAK_DEMO = {
+  "toc": [
+    {
+      "part": "Phần 1",
+      "title": "Nền tảng",
+      "chapters": [
+        [
+          "Chương 1",
+          "Từ nói hay đến nói tạo ảnh hưởng",
+          "S-PEAK là gì, vì sao năng lực nói là một meta-skill và cách dùng Speaking Canvas để xây dựng bài nói."
+        ],
+        [
+          "Chương 2",
+          "Điều bạn cần biết trước khi bắt đầu",
+          "Người nghe chỉ quan tâm điều liên quan đến họ. Audience Scan và hai loại niềm tin: chuyên môn và cá nhân."
+        ]
+      ]
+    },
+    {
+      "part": "Phần 2",
+      "title": "Thu hút và xây dựng niềm tin",
+      "chapters": [
+        [
+          "Chương 3",
+          "Mở đầu: chào mừng, thu hút, kết nối, mục tiêu",
+          "Ba nhiệm vụ của phần mở đầu và cách đặt câu hỏi để người nghe tham gia ngay từ đầu."
+        ],
+        [
+          "Chương 4",
+          "Giới thiệu bản thân theo mô hình VES",
+          "Vision, Expertise, Signature: giới thiệu để tạo giá trị cho người nghe, không phải để liệt kê thành tích."
+        ],
+        [
+          "Chương 5",
+          "Câu chuyện cá nhân: kết nối và xây dựng niềm tin",
+          "Chọn và kể câu chuyện có trọng tâm với mô hình DTR: Down, Turn, Rise."
+        ]
+      ]
+    },
+    {
+      "part": "Phần 3",
+      "title": "Nội dung cốt lõi",
+      "chapters": [
+        [
+          "Chương 6",
+          "Xây dựng nội dung cốt lõi",
+          "Quy tắc số 3: chọn điều quan trọng nhất thay vì nói tất cả những gì bạn biết."
+        ],
+        [
+          "Chương 7",
+          "Gọi tên rào cản của người nghe",
+          "Xác định ba rào cản đang ngăn người nghe đạt mục tiêu, với bốn cách tìm ra chúng."
+        ],
+        [
+          "Chương 8",
+          "Đưa ra giải pháp có thể áp dụng",
+          "Chọn ba giải pháp liên quan nhất và nâng cấp thành một mô hình dễ nhớ."
+        ],
+        [
+          "Chương 9",
+          "Làm cho nội dung dễ hiểu và đáng nhớ",
+          "Năm cách tăng chiều sâu: câu chuyện, dữ liệu gây bất ngờ, câu hỏi tương tác, câu trích dẫn và phép ẩn dụ."
+        ]
+      ]
+    },
+    {
+      "part": "Phần 4",
+      "title": "Kết thúc và hoàn thiện",
+      "chapters": [
+        [
+          "Chương 10",
+          "Kết bài: thông điệp cốt lõi và bước tiếp theo",
+          "The One Thing và Call to Action: để người nghe nhớ một điều và biết làm gì tiếp theo."
+        ],
+        [
+          "Chương 11",
+          "Hoàn thiện Signature Talk",
+          "Ghép các phần thành bài nói 15–20 phút, kèm một bài nói mẫu của một chuyên gia."
+        ]
+      ]
+    }
   ],
-  sample: [
+  "readerNotice": "Trích từ Lời tác giả trong bản thảo. Nội dung có thể được chỉnh sửa trước khi xuất bản.",
+  "sample": [
     {
-      label: '01 / NỘI DUNG DEMO',
-      title: 'Một ý chính đáng để người nghe mang theo',
-      paragraphs: [
-        'Hãy hình dung bạn có mười phút để chia sẻ về lĩnh vực mình đã làm nhiều năm. Bạn có thể kể rất nhiều điều: kiến thức, trải nghiệm, những bài học và cả các giải pháp đã từng thử. Câu hỏi để bắt đầu là: sau mười phút ấy, bạn muốn người nghe mang theo điều gì?',
-        'Trong bài thực hành minh họa này, hãy chọn một ý chính và viết nó thành một câu. Câu đó có thể nói về một vấn đề cần nhìn lại, một lựa chọn cần cân nhắc hoặc một cách tiếp cận bạn muốn cùng người nghe khám phá.',
-        'Bạn chưa cần tìm một câu thật kêu. Hãy dùng ngôn ngữ mà chính người nghe có thể dùng trong công việc của họ. Đọc lại câu vừa viết và tự hỏi: ý này đang nói với ai, trong tình huống nào?',
-        'Thử viết tiếp: “Sau phần chia sẻ này, tôi muốn người nghe hiểu rõ hơn về…” rồi hoàn thành câu bằng một ý cụ thể. Nếu có nhiều ý, hãy ghi chúng ra và chọn ý cần ưu tiên cho lần nói này.',
-        'Gợi ý thực hành DEMO: viết thông điệp của bạn trong tối đa hai câu. Đây là bài tập minh họa cho trải nghiệm đọc thử của landing page, không phải bài tập trích từ sách.'
-      ]
+      "h": "Lời tác giả"
     },
     {
-      label: '02 / NỘI DUNG DEMO',
-      title: 'Đặt chuyên môn vào bối cảnh của người nghe',
-      paragraphs: [
-        'Cùng một chủ đề, bạn có thể chọn cách trình bày khác nhau khi nói với một khách hàng mới, một nhóm đồng nghiệp hoặc đội ngũ đang cùng giải quyết vấn đề. Điều cần chuẩn bị là bối cảnh của cuộc trò chuyện.',
-        'Trước khi sắp xếp nội dung, hãy ghi lại ba câu hỏi: người nghe đang cần làm việc gì; họ đang vướng ở đâu; và phần chuyên môn nào của bạn liên quan trực tiếp đến tình huống đó?',
-        'Từ các câu trả lời, hãy chọn một ví dụ thật mà bạn có quyền chia sẻ. Mô tả ngắn bối cảnh, điều đã được thử và góc nhìn bạn muốn rút ra. Giữ nguyên giới hạn của ví dụ; một trải nghiệm riêng không tự đại diện cho mọi trường hợp.',
-        'Tiếp theo, thử thay một thuật ngữ chuyên môn bằng một tình huống dễ hình dung. Bạn vẫn có thể giữ khái niệm cần thiết, nhưng hãy giải thích nó bằng ngôn ngữ phù hợp với người đang nghe.',
-        'Gợi ý thực hành DEMO: chọn một đoạn bạn thường giới thiệu về công việc của mình. Viết lại đoạn đó cho một nhóm người nghe cụ thể và so sánh điều đã thay đổi.'
-      ]
+      "p": "Chín giờ tối, một ngày đầu tháng Mười Hai. Tôi đang ở một mình trong phòng khách sạn tại Vũng Tàu, trong một chuyến công tác, thì chuông điện thoại reo. Nhìn màn hình, tôi thấy một số lạ từ Singapore."
     },
     {
-      label: '03 / NỘI DUNG DEMO',
-      title: 'Rà lại bài nói trước khi bước lên sân khấu',
-      paragraphs: [
-        'Khi đã có thông điệp và ví dụ, bạn có thể thử trình bày thành tiếng. Trong lượt đầu, hãy chú ý xem các ý đang đi theo một mạch mà chính bạn có thể giải thích rõ ràng hay chưa.',
-        'Rà lại phần mở đầu: người nghe đã có đủ bối cảnh để hiểu vì sao chủ đề này liên quan đến họ chưa? Rà phần nội dung: mỗi ví dụ đang làm rõ ý nào? Rà phần kết: bạn muốn mời người nghe suy nghĩ hoặc làm gì tiếp theo?',
-        'Bạn có thể ghi âm một lượt và nghe lại, hoặc nhờ một người phù hợp góp ý về điều họ hiểu và điều còn chưa rõ. Ghi nhận phản hồi theo từng điểm cụ thể để chọn phần cần chỉnh.',
-        'Một lời mời bước tiếp có thể là một câu hỏi để suy ngẫm, một bài thực hành hoặc một cuộc trao đổi sau buổi chia sẻ. Hãy chọn lời mời phù hợp với bối cảnh và nói rõ người nghe có thể làm gì.',
-        'Kết thúc bản DEMO: phần minh họa này chỉ phục vụ duyệt giao diện. Mục lục, trích đoạn và PDF chính thức sẽ được thay bằng tài liệu do tác giả duyệt trước khi sử dụng làm nội dung của sách.'
-      ]
+      "p": "Tôi bắt máy. Đầu dây bên kia là giọng một người phụ nữ nước ngoài."
+    },
+    {
+      "p": "“Chào Nam, rất vui được kết nối với bạn. Tôi đến từ HRM Asia, một tổ chức về nhân sự trong khu vực Đông Nam Á. Tháng Ba tới, chúng tôi sẽ tổ chức sự kiện CHRO Series, quy tụ các CHRO, HRD và lãnh đạo nhân sự cấp cao từ những công ty, tập đoàn lớn tại Việt Nam. Chúng tôi đã xem hồ sơ của bạn và muốn mời bạn làm người chủ trì cho chương trình.”"
+    },
+    {
+      "p": "Nhưng nếu hỏi lúc đó tôi có tự tin không, câu trả lời là không. Tôi đồng ý tham gia, nhưng chỉ cần nghĩ đến việc đứng trước những lãnh đạo cấp cao khác, tôi đã thấy tim mình đập nhanh hơn mức bình thường, không phải bởi vì sự hưng phấn, mà là do sự lo lắng."
+    },
+    {
+      "p": "Đó là một khoảnh khắc quan trọng, khi tôi nhận ra một bài học lớn: đôi khi chúng ta nghĩ mình thiếu tự tin, nhưng điều mình thật sự thiếu là sự rõ ràng. Ta chưa biết phải nói điều gì, nói với ai và dẫn dắt người nghe đi qua những nội dung nào. Một framework tốt không thể thay bạn thực hiện công việc nói, nhưng nó cho bạn một cấu trúc để biết mình đang đứng ở đâu và cần đi tiếp về đâu."
+    },
+    {
+      "p": "Có bao nhiêu lần bạn được trao một cơ hội nhưng đã từ chối vì nghĩ mình chưa sẵn sàng? Hoặc bạn nhận lời rồi, nhưng sau đó lại đầy sự lo lắng và tự hỏi: “Bây giờ mình phải nói gì đây?”"
+    },
+    {
+      "p": "Đó cũng là lý do tôi viết quyển sách này."
+    },
+    {
+      "p": "Tôi muốn những coach, trainer, consultant và chuyên gia như bạn có thể xây dựng một Signature Talk mang dấu ấn riêng - một bài nói giúp bạn thể hiện rõ chuyên môn, kết nối với người nghe và mở ra cuộc trò chuyện với những khách hàng phù hợp. Public speaking không chỉ dành cho người sinh ra đã hoạt ngôn hoặc bước lên sân khấu là lập tức tỏa sáng. Đây là năng lực có thể phát triển từng bước bằng một phương pháp rõ ràng và sự thực hành phù hợp."
+    },
+    {
+      "p": "Hy vọng quyển sách này sẽ trở thành một người bạn đồng hành thực tế, giúp bạn thiết kế bài nói của mình, khẳng định vị thế của mình với tư cách là chuyên gia, người làm nghề chuyên nghiệp hay nhà lãnh đạo - và quan trọng hơn, giúp bạn không bỏ lỡ những cơ hội mà mình xứng đáng có được chỉ vì chưa biết bắt đầu từ đâu."
     }
   ]
 };

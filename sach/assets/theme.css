@@ -1,0 +1,120 @@
+/* Theme xanh lá + cam cho trang sách S-PEAK! (cùng bảng màu site s-peak.vn, 12/2026)
+   Nạp SAU CÙNG. Gỡ dòng <link> theme.css trong index.html là về giao diện cũ.
+   Cam-đỏ: nút chính, từ khoá. Teal: nhãn nhỏ, số thứ tự. Xanh lá: dấu tick, thanh nhấn. */
+:root{
+  --orange:#ff8a35; --red:#ff2b1e;
+  --teal:#10a89a; --teal-deep:#0e8a7d; --teal-ink:#084740; --teal-light:#3fb8a9; --teal-text:#0b7166;
+  --green:#26b060; --mint:#c8eedc; --mint-soft:#e8f6ef;
+  --paper:#f7f5f2; --ink:#0d0d0d; --ink-soft:#1d2321;
+  --gradient:linear-gradient(135deg,var(--orange),var(--red));
+  --gradient-green:linear-gradient(90deg,var(--teal),var(--green));
+  --stripe:linear-gradient(90deg,var(--teal) 0%,var(--green) 38%,var(--orange) 62%,var(--red) 100%);
+  --dots-dark:radial-gradient(rgba(247,245,242,.07) 1px,transparent 1.6px) 0 0/22px 22px;
+  --dots-light:radial-gradient(rgba(8,71,64,.07) 1px,transparent 1.6px) 0 0/22px 22px;
+  --glow-dark:radial-gradient(ellipse 60% 70% at 8% 0%,rgba(16,168,154,.34),transparent 70%),
+              radial-gradient(ellipse 55% 65% at 96% 100%,rgba(255,138,53,.3),rgba(255,43,30,.08) 45%,transparent 72%);
+}
+::selection{background:rgba(16,168,154,.26)}
+.button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,.close-button:focus-visible{outline-color:var(--teal)}
+input:focus,textarea:focus{border-color:var(--teal)}
+body{background:var(--paper)}
+
+/* tiêu đề: từ khoá chạy gradient cam-đỏ */
+h1 em,h2 em{color:var(--red);background:var(--gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.final-cta h2 em{background:none;-webkit-text-fill-color:#fff;color:#fff}
+
+/* header có vạch stripe */
+.site-header{background:rgba(8,28,26,.95);position:sticky}
+.site-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--stripe)}
+.site-header nav a:hover{color:var(--teal-light)}
+.review-notice{background:var(--teal-ink);color:#d6efe7}
+.review-dot{background:var(--green)}
+
+/* nhãn nhỏ: teal + thanh teal→green */
+.section-kicker{display:inline-flex;align-items:center;gap:10px;color:var(--teal-text)}
+.section-kicker::before{content:"";width:26px;height:4px;border-radius:2px;background:var(--gradient-green);flex:none}
+.dark-section .section-kicker,.author-section .section-kicker{color:var(--teal-light)}
+.final-cta .section-kicker{color:var(--teal-ink)}
+.final-cta .section-kicker::before{background:var(--teal-ink)}
+.author-line{color:var(--teal-light)}
+.index,.reflection-list>div span,.purchase-steps li>span,.paper-eyebrow,.reader-kicker,.toc-group span{color:var(--teal-text)}
+.dark-section .index,.order-section .purchase-steps li>span,.book-note .paper-eyebrow,.reader-kicker{color:var(--teal-light)}
+.toc-part{color:var(--teal-text)}
+.audience-question{color:var(--teal-text);border-top-color:rgba(16,168,154,.35)}
+.source-note{color:#5d6562}
+
+/* nhãn demo/mục lục dạng pill teal */
+.demo-label{background:var(--teal);color:#f7f5f2;border:2px solid var(--mint);border-radius:999px;padding:4px 12px;letter-spacing:.12em}
+
+/* hero: ánh teal trên-trái + cam dưới-phải + chấm */
+.hero{background:var(--dots-dark),var(--glow-dark),#0a1211}
+.hero-bottom{border-top-color:var(--line-dark,rgba(247,245,242,.14))}
+.availability>span{background:var(--green);box-shadow:0 0 0 4px rgba(38,176,96,.22)}
+.book-ground{background:radial-gradient(closest-side,rgba(16,168,154,.45),transparent)}
+
+/* nút */
+.button-primary{background:var(--gradient);color:#fff}
+.button-outline{border-color:var(--teal-ink);color:var(--teal-ink)}
+.button-outline:hover{background:var(--teal-ink);color:#fff}
+.button-dark{background:var(--teal-ink)}
+
+/* audience + value + fit */
+.audience-section{background:var(--dots-light),var(--paper)}
+.audience-grid article{border-top:4px solid transparent;border-image:var(--stripe) 1;border-image-slice:1;border-radius:0;background:#fff;box-shadow:0 14px 36px rgba(8,71,64,.08)}
+.value-section{background:var(--mint-soft)}
+.reflection-list>div{border-bottom-color:rgba(8,71,64,.16)}
+.fit-section{background:var(--dots-light),var(--paper)}
+.fit-yes{border-top:4px solid var(--green)!important;box-shadow:0 14px 36px rgba(8,71,64,.08)}
+.fit-yes ul{list-style:none;padding-left:0}
+.fit-yes li{position:relative;padding-left:30px}
+.fit-yes li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center;margin-top:3px}
+.fit-no{border-color:rgba(8,71,64,.28)!important}
+.fit-no li::marker{color:var(--red)}
+
+/* mục lục + thẻ sách */
+.toc-group{border-top-color:var(--teal-ink)}
+.toc-item{border-top-color:rgba(8,71,64,.14)}
+.toc-item:last-child{border-bottom-color:rgba(8,71,64,.14)}
+.book-note{background:var(--dots-dark),var(--glow-dark),var(--teal-ink);color:#f1faf6}
+.paper-corner{background:linear-gradient(225deg,var(--paper) 50%,var(--orange) 50%)}
+.paper-rule{background:var(--gradient-green)}
+.book-specs div{border-top-color:rgba(200,238,220,.2)}
+.book-specs dt,.paper-note{color:#b4d8cb}
+.preview-invitation{background:#fff;border-color:rgba(8,71,64,.14);box-shadow:0 14px 36px rgba(8,71,64,.08)}
+.form-status.ok{color:var(--green)}
+
+/* tác giả */
+.author-section{background:var(--dots-dark),var(--glow-dark),#0a1211}
+.author-role{color:var(--teal-light)}
+.author-stats div{border-top:4px solid transparent;border-image:var(--gradient-green) 1}
+blockquote{border-left-color:var(--orange)}
+.author-photo img{box-shadow:0 24px 60px rgba(0,0,0,.4),0 0 0 3px rgba(200,238,220,.25)}
+
+/* đặt sách + cta + footer */
+.order-section{background:var(--dots-dark),var(--glow-dark),#0a1211}
+.order-pitch{background:rgba(8,71,64,.28);border-color:rgba(200,238,220,.18)}
+.order-pitch-price strong,.hero-price strong{color:#fff}
+.final-cta{background:var(--gradient);position:relative}
+.final-cta::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--stripe)}
+.final-cta .button-primary{background:var(--teal-ink);color:#fff}
+.site-footer{background:#081311;position:relative}
+.site-footer::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--stripe)}
+.footer-support a{color:var(--teal-light)}
+.footer-bottom{border-top-color:rgba(200,238,220,.16)}
+
+/* faq */
+details,details:last-child{border-color:rgba(8,71,64,.16)}
+summary span{color:var(--teal)}
+.faq-list a{color:var(--teal-text)}
+
+/* popup */
+.order-dialog-head,.reader-toolbar{background:var(--teal-ink)}
+.order-dialog-head .section-kicker,.reader-kicker{color:var(--teal-light)}
+.order-dialog-head .section-kicker::before{background:var(--gradient-green)}
+.download-link{color:var(--mint)}
+.field-error{color:var(--red)}
+.confirmation-symbol{background:var(--green);color:#fff}
+.reader-notice{background:var(--mint-soft);color:var(--teal-ink)}
+.reader-end span{color:var(--green)}
+.order-summary{background:#fff}
+.summary-total strong{color:var(--teal-ink)}
