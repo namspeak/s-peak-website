@@ -1702,3 +1702,6 @@
   .t-logo-track li { width: 132px; height: 64px; padding: 10px 14px; }
   .t-logo-track img { max-width: 100px; max-height: 34px; }
 }
+
+/* Heading xuống dòng cố định */
+.t-line{display:block}

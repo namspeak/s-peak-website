@@ -137,7 +137,8 @@
     podcastHeading: 'Nam on podcasts and talk shows',
 
     coachEyebrow: '04 · 1-1 Coaching',
-    coachHeading: 'Results from 1-1 coaching clients',
+    coachHeadingA: 'Results from',
+    coachHeadingB: '1-1 coaching clients',
     coachSub: 'Figures shared by clients after working 1-1 with Nam.',
     trinhResult: 'VND in revenue',
     trinhDetail: 'Reached after just over 45 days of coaching.',
