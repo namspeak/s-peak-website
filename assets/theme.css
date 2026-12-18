@@ -42,7 +42,7 @@
   --glow-dark:
     radial-gradient(ellipse 60% 70% at 8% 0%, rgba(16, 168, 154, .34), transparent 70%),
     radial-gradient(ellipse 55% 65% at 96% 100%, rgba(255, 138, 53, .3), rgba(255, 43, 30, .08) 45%, transparent 72%);
-  --display: Anton, "Plus Jakarta Sans", Impact, sans-serif;
+  --display: Anton, "Montserrat", Impact, sans-serif;
 }
 
 ::selection {

@@ -3,7 +3,7 @@
 /* 1. Dải chip số liệu ngay dưới CTA hero */
 .proof-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
 .proof-chips li{display:inline-flex;align-items:baseline;gap:8px;padding:9px 16px;border:1px solid var(--mint,#c8eedc);border-radius:999px;background:#fff;color:var(--muted,#5d6562);font-size:.9rem;line-height:1.3}
-.proof-chips strong{color:var(--teal-ink,#084740);font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:1.15rem;font-weight:400;letter-spacing:.01em}
+.proof-chips strong{color:var(--teal-ink,#084740);font-family:Anton,"Montserrat",sans-serif;font-size:1.15rem;font-weight:400;letter-spacing:.01em}
 .proof-chips a{color:var(--teal-text,#0b7166);font-weight:700;text-decoration:none}
 .proof-chips a:hover{text-decoration:underline}
 .proof-chips .proof-chip-link{border-color:transparent;background:transparent;padding-left:4px}
@@ -31,8 +31,8 @@
 .proof-card-media{aspect-ratio:4/3;overflow:hidden;background:var(--mint-soft,#e8f6ef)}
 .proof-card-media img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .proof-card-body{display:flex;flex:1;flex-direction:column;gap:8px;padding:22px 24px 24px}
-.proof-number{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:clamp(2.2rem,4vw,3rem);line-height:1.05;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.proof-number small{font-family:"Plus Jakarta Sans",sans-serif;font-size:.95rem;font-weight:700;color:var(--teal-ink,#084740);-webkit-text-fill-color:var(--teal-ink,#084740)}
+.proof-number{margin:0;font-family:Anton,"Montserrat",sans-serif;font-size:clamp(2.2rem,4vw,3rem);line-height:1.05;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.proof-number small{font-family:"Montserrat",sans-serif;font-size:.95rem;font-weight:700;color:var(--teal-ink,#084740);-webkit-text-fill-color:var(--teal-ink,#084740)}
 .proof-card-body p{margin:0;color:var(--ink-soft,#1d2321)}
 .proof-who{margin-top:auto!important;padding-top:14px;border-top:1px dashed var(--mint,#c8eedc);font-size:.88rem;color:var(--muted,#5d6562)!important}
 .proof-who strong{display:block;color:var(--ink,#0d0d0d);font-size:.98rem}
@@ -44,7 +44,7 @@
 .proof-quote-photo{width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--teal,#10a89a)}
 .proof-quote-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .proof-quote blockquote{margin:0}
-.proof-quote blockquote p{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.15;text-transform:uppercase}
+.proof-quote blockquote p{margin:0;font-family:Anton,"Montserrat",sans-serif;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.15;text-transform:uppercase}
 .proof-quote blockquote p em{font-style:normal;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
 .proof-quote figcaption{margin-top:18px;color:rgba(247,245,242,.75);font-size:.95rem}
 .proof-quote figcaption strong{color:#fff}
@@ -77,7 +77,7 @@
 /* 7. Dải kết quả coaching gọn (trang hồ sơ) */
 .proof-strip{padding:34px 0;background:var(--paper,#f7f5f2);border-top:1px solid var(--line,#e2ded6);border-bottom:1px solid var(--line,#e2ded6)}
 .proof-strip-inner{display:grid;grid-template-columns:minmax(0,.9fr) repeat(3,minmax(0,1fr)) auto;gap:24px;align-items:center}
-.proof-strip-title{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:1.35rem;line-height:1.2;text-transform:uppercase}
+.proof-strip-title{margin:0;font-family:Anton,"Montserrat",sans-serif;font-size:1.35rem;line-height:1.2;text-transform:uppercase}
 .proof-strip-item .proof-number{font-size:2rem;margin:0}
 .proof-strip-item p{margin:2px 0 0;color:var(--muted,#5d6562);font-size:.86rem;line-height:1.4}
 
