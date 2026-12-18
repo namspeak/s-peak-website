@@ -1,0 +1,97 @@
+/* Testimonial touchpoints trên homepage và trang hồ sơ (nạp sau theme.css) */
+
+/* 1. Dải chip số liệu ngay dưới CTA hero */
+.proof-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.proof-chips li{display:inline-flex;align-items:baseline;gap:8px;padding:9px 16px;border:1px solid var(--mint,#c8eedc);border-radius:999px;background:#fff;color:var(--muted,#5d6562);font-size:.9rem;line-height:1.3}
+.proof-chips strong{color:var(--teal-ink,#084740);font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:1.15rem;font-weight:400;letter-spacing:.01em}
+.proof-chips a{color:var(--teal-text,#0b7166);font-weight:700;text-decoration:none}
+.proof-chips a:hover{text-decoration:underline}
+.proof-chips .proof-chip-link{border-color:transparent;background:transparent;padding-left:4px}
+
+/* 2. Dải logo khách hàng chạy ngang */
+.proof-logos{padding:26px 0 24px;background:#0a1211;border-top:3px solid transparent;border-image:var(--stripe) 1;overflow:hidden}
+.proof-logos-label{margin:0 0 16px;text-align:center;color:rgba(247,245,242,.68);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.proof-logos-viewport{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.proof-logos-track{display:flex;align-items:center;gap:14px;width:max-content;margin:0;padding:0;list-style:none;animation:proof-scroll 70s linear infinite}
+.proof-logos:hover .proof-logos-track{animation-play-state:paused}
+.proof-logos-track li{display:flex;align-items:center;justify-content:center;height:64px;padding:0 22px;border-radius:12px;background:#fff}
+.proof-logos-track li:has(img[src*="-white"]){background:#1d2321}
+.proof-logos-track img{display:block;width:auto;height:36px;max-width:140px;object-fit:contain}
+@keyframes proof-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.proof-logos-track{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
+
+/* 3. Khối kết quả học viên (3 thẻ) */
+.proof-results{background:var(--paper,#f7f5f2)}
+.proof-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 64px;align-items:end;margin-bottom:44px}
+.proof-head h2{margin:0}
+.proof-head h2 em{font-style:normal;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.proof-head p{margin:0;color:var(--muted,#5d6562)}
+.proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.proof-card{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:#fff;box-shadow:0 18px 40px -28px rgba(8,71,64,.45);border-top:4px solid transparent;border-image:var(--stripe) 1}
+.proof-card-media{aspect-ratio:4/3;overflow:hidden;background:var(--mint-soft,#e8f6ef)}
+.proof-card-media img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.proof-card-body{display:flex;flex:1;flex-direction:column;gap:8px;padding:22px 24px 24px}
+.proof-number{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:clamp(2.2rem,4vw,3rem);line-height:1.05;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.proof-number small{font-family:"Plus Jakarta Sans",sans-serif;font-size:.95rem;font-weight:700;color:var(--teal-ink,#084740);-webkit-text-fill-color:var(--teal-ink,#084740)}
+.proof-card-body p{margin:0;color:var(--ink-soft,#1d2321)}
+.proof-who{margin-top:auto!important;padding-top:14px;border-top:1px dashed var(--mint,#c8eedc);font-size:.88rem;color:var(--muted,#5d6562)!important}
+.proof-who strong{display:block;color:var(--ink,#0d0d0d);font-size:.98rem}
+.proof-more{display:flex;justify-content:center;margin-top:34px}
+
+/* 4. Câu trích lớn */
+.proof-quote{position:relative;padding-block:clamp(56px,7vw,88px);overflow:hidden;background:radial-gradient(circle at 0 0,rgba(16,168,154,.35),transparent 45%),radial-gradient(circle at 100% 100%,rgba(255,138,53,.28),transparent 45%),#0a1211;color:#f7f5f2}
+.proof-quote-inner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center;max-width:1040px;margin:0 auto}
+.proof-quote-photo{width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--teal,#10a89a)}
+.proof-quote-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.proof-quote blockquote{margin:0}
+.proof-quote blockquote p{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.15;text-transform:uppercase}
+.proof-quote blockquote p em{font-style:normal;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.proof-quote figcaption{margin-top:18px;color:rgba(247,245,242,.75);font-size:.95rem}
+.proof-quote figcaption strong{color:#fff}
+.proof-quote figcaption a{color:var(--teal-light,#3fb8a9);font-weight:700}
+
+/* 5. Ba lời giới thiệu đối tác (trang hồ sơ) */
+.proof-partners{background:var(--mint-soft,#e8f6ef)}
+.proof-partner{margin:0;display:flex;flex-direction:column;gap:16px;padding:28px;border-radius:18px;background:#fff;box-shadow:0 18px 40px -30px rgba(8,71,64,.5)}
+.proof-partner-logo{display:flex;align-items:center;height:42px}
+.proof-partner-logo img{height:100%;width:auto;max-width:150px;object-fit:contain}
+.proof-partner-logo--dark{padding:6px 12px;border-radius:8px;background:#0d0d0d;width:fit-content}
+.proof-partner blockquote{margin:0;flex:1}
+.proof-partner blockquote p{margin:0;color:var(--ink,#0d0d0d);font-size:1.12rem;font-weight:700;line-height:1.45}
+.proof-partner blockquote p::before{content:"“";display:block;height:.55em;color:var(--orange,#ff8a35);font-family:Anton,sans-serif;font-size:3rem;line-height:1}
+.proof-partner figcaption{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px dashed var(--mint,#c8eedc);font-size:.88rem;color:var(--muted,#5d6562)}
+.proof-partner figcaption img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.proof-partner figcaption strong{display:block;color:var(--ink,#0d0d0d)}
+
+/* 6. Điểm báo cáo (trang hồ sơ) */
+.proof-scores{background:radial-gradient(circle at 0 0,rgba(16,168,154,.32),transparent 45%),radial-gradient(circle at 100% 100%,rgba(255,138,53,.22),transparent 45%),#0a1211;color:#f7f5f2}
+.proof-scores .proof-head p{color:rgba(247,245,242,.72)}
+.proof-scores .proof-head h2{color:#fff}
+.proof-score{padding:26px 26px 24px;border:1px solid rgba(63,184,169,.35);border-radius:18px;background:rgba(8,71,64,.35)}
+.proof-score .proof-number{font-size:clamp(2.6rem,5vw,3.6rem)}
+.proof-score .proof-number small{color:#f7f5f2;-webkit-text-fill-color:#f7f5f2}
+.proof-score h3{margin:10px 0 6px;color:#fff;font-size:1.05rem}
+.proof-score p{margin:0;color:rgba(247,245,242,.7);font-size:.92rem}
+.proof-scores .button--text{color:var(--teal-light,#3fb8a9)}
+
+/* 7. Dải kết quả coaching gọn (trang hồ sơ) */
+.proof-strip{padding:34px 0;background:var(--paper,#f7f5f2);border-top:1px solid var(--line,#e2ded6);border-bottom:1px solid var(--line,#e2ded6)}
+.proof-strip-inner{display:grid;grid-template-columns:minmax(0,.9fr) repeat(3,minmax(0,1fr)) auto;gap:24px;align-items:center}
+.proof-strip-title{margin:0;font-family:Anton,"Plus Jakarta Sans",sans-serif;font-size:1.35rem;line-height:1.2;text-transform:uppercase}
+.proof-strip-item .proof-number{font-size:2rem;margin:0}
+.proof-strip-item p{margin:2px 0 0;color:var(--muted,#5d6562);font-size:.86rem;line-height:1.4}
+
+@media (max-width:900px){
+  .proof-head{grid-template-columns:1fr}
+  .proof-grid{grid-template-columns:1fr}
+  .proof-quote-inner{grid-template-columns:1fr;gap:22px}
+  .proof-quote-photo{width:110px}
+  .proof-strip-inner{grid-template-columns:1fr 1fr}
+  .proof-strip-title{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .proof-chips li{font-size:.84rem}
+  .proof-logos-track li{height:52px;padding:0 16px}
+  .proof-logos-track img{height:28px;max-width:110px}
+  .proof-card-media{aspect-ratio:16/10}
+}
