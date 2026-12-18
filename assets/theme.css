@@ -734,3 +734,16 @@ h3 {
 .profile-activity-section .eyebrow {
   color: var(--mint);
 }
+
+/* Chữ gradient (background-clip:text) bị cắt mất dấu tiếng Việt nằm cao hơn khung chữ
+   (vd. dấu hỏi trong "HIỂU"). Nới vùng nền lên trên/xuống dưới, rồi bù bằng margin âm
+   để bố cục không xê dịch. */
+.text-green,.gradient-text,.t-hero-title span,.t-coach-result em,.gallery-head em,
+h1 em,h2 em,h3 em,.proof-head h2 em,.proof-quote blockquote p em{
+  padding-top:.3em;margin-top:-.3em;padding-bottom:.12em;margin-bottom:-.12em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone
+}
+.proof-number{padding-top:.3em!important;margin-top:-.3em!important;padding-bottom:.12em!important;margin-bottom:-.12em!important}
+
+/* Tiêu đề: cân dòng để tránh tách từ ghép tiếng Việt ra hai dòng */
+h1,h2,h3,blockquote p{text-wrap:balance}

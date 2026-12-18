@@ -118,3 +118,9 @@ summary span{color:var(--teal)}
 .reader-end span{color:var(--green)}
 .order-summary{background:#fff}
 .summary-total strong{color:var(--teal-ink)}
+
+/* Chữ gradient bị cắt mất dấu tiếng Việt: nới vùng nền, bù margin âm để bố cục giữ nguyên */
+h1 em,h2 em{padding-top:.3em;margin-top:-.3em;padding-bottom:.12em;margin-bottom:-.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* Tiêu đề: cân dòng để tránh tách từ ghép tiếng Việt ra hai dòng */
+h1,h2,h3,blockquote p{text-wrap:balance}
