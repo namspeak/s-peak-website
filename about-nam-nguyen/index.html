@@ -4,51 +4,739 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf5">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Nam Nguyễn — Influential Speaking Coach, Facilitator và Founder S-PEAK.">
-  <title>Nam Nguyễn | Founder S-PEAK &amp; Influential Speaking Coach</title>
+  <meta name="description" content="Hồ sơ chuyên gia 2026 của Nguyễn Hoàng Nam: Diễn giả quốc tế, Điều phối đào tạo, Khai vấn lãnh đạo và Nhà sáng lập S-PEAK.">
+  <title>Nguyễn Hoàng Nam | Hồ sơ chuyên gia 2026 · S-PEAK</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="preload" href="../assets/images/nam-nguyen.jpg" as="image">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="../assets/styles.css">
-  <style>
-    .about-page{padding-top:clamp(7rem,12vw,9rem)}
-    .about-page .about-grid{align-items:start}
-    .about-points{display:grid;gap:1.25rem;margin:2.5rem 0}
-    .about-points h3{margin:0 0 .25rem;font-size:1.05rem}
-    .about-points p{margin:0}
-    .about-links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
-  </style>
+  <link rel="stylesheet" href="../assets/profile.css">
+  <link rel="stylesheet" href="../assets/activity.css">
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/profile.js" defer></script>
+  <script src="../assets/activity.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Đi tới nội dung chính</a>
+
+  <header class="site-header site-header--subpage" data-site-header>
     <div class="container header-inner">
-      <a class="brand" href="/" aria-label="S-PEAK — về trang chủ"><img class="brand-logo" src="../assets/images/speak-logo-crop.png" width="420" height="290" alt="S-PEAK"><span class="brand-note">Ecosystem</span></a>
-      <a class="header-cta" href="/#he-sinh-thai">Tìm chương trình phù hợp</a>
+      <a class="brand" href="../" aria-label="S-PEAK, về trang chủ" data-i18n-aria="brandAria">
+        <img class="brand-logo" src="../assets/images/speak-logo-crop.png" width="420" height="290" alt="S-PEAK">
+        <span class="brand-note">Ecosystem</span>
+      </a>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Điều hướng chính" data-i18n-aria="primaryNavAria">
+        <a href="../#he-sinh-thai" data-i18n="navPrograms">Chương trình</a>
+        <a href="../#community" data-i18n="navCommunity">Community</a>
+        <a href="../#community" data-i18n="navPractice">Practice &amp; Mentoring</a>
+        <a href="../#resources" data-i18n="navResources">Sách &amp; Tài liệu</a>
+        <a href="./" aria-current="page" data-i18n="navAbout">About Nam Nguyễn</a>
+        <a href="https://web.facebook.com/speakbynamnguyen" target="_blank" rel="noopener noreferrer" data-i18n="navFanpage">Fanpage</a>
+        <a href="https://web.facebook.com/HuHaNa1508/" target="_blank" rel="noopener noreferrer" data-i18n="navFbNam">Facebook Nam Nguyễn</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Chọn ngôn ngữ" data-i18n-aria="langGroupAria">
+          <button type="button" data-set-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="header-cta" href="#tu-van" data-open-consult="Đào tạo doanh nghiệp" data-i18n="headerCta">Liên hệ hợp tác</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Menu điều hướng" data-i18n-aria="menuToggleAria">
+          <span class="sr-only">Mở menu</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="section about-section about-page">
-      <div class="container about-grid">
-        <figure class="about-image">
-          <img src="../assets/images/nam-nguyen.jpg" width="932" height="1400" alt="Nam Nguyễn, founder của S-PEAK">
-        </figure>
-        <div class="about-copy">
-          <p class="eyebrow">Influential Speaking Coach · Facilitator · Founder S-PEAK</p>
-          <h1>Nam Nguyễn</h1>
-          <p class="about-role">Đồng hành cùng chuyên gia, trainer, coach và leader biến điều họ hiểu sâu thành thông điệp người khác có thể hiểu, nhớ và ứng dụng.</p>
-          <h2>Từ việc nói tốt hơn đến việc hiểu rõ hơn cách mình muốn tạo ảnh hưởng.</h2>
-          <p>Người có chuyên môn thường không thiếu điều để nói. Điều họ cần là một cách nhìn rõ hơn về bản thân, người nghe và mục đích của cuộc trò chuyện. S-PEAK được hình thành để tạo ra những hành trình học tập nơi kỹ thuật đi cùng trải nghiệm, thực hành và sự phản chiếu cá nhân.</p>
-          <div class="about-points">
-            <div><h3>Tình huống thật</h3><p>Bắt đầu từ bài nói, dịch vụ, lớp học hoặc thử thách mà người học đang thực sự đối mặt.</p></div>
-            <div><h3>Thực hành có chủ đích</h3><p>Mỗi khung phương pháp được thử, quan sát và điều chỉnh trong hành động.</p></div>
-            <div><h3>Phản hồi để tự nhìn thấy</h3><p>Phản hồi không nhằm tạo ra một khuôn mẫu giống nhau, mà giúp người học nhận ra lựa chọn phù hợp hơn với mình.</p></div>
+  <main id="main-content" class="profile-main">
+    <!-- 1. Editorial Dossier Hero & Impact Bar -->
+    <section class="profile-hero" id="top">
+      <div class="container">
+        <nav class="profile-breadcrumb" aria-label="Breadcrumb">
+          <a href="../" data-i18n="breadcrumbHome">Trang chủ S-PEAK</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="breadcrumbCurrent">Hồ sơ Nguyễn Hoàng Nam</span>
+        </nav>
+
+        <div class="profile-hero-grid">
+          <div class="profile-hero-copy">
+            <div class="profile-hero-topline">
+              <p class="eyebrow eyebrow--boxed" data-i18n="heroEyebrow">Hồ sơ chuyên gia 2026</p>
+              <button class="profile-lang-inline" type="button" data-toggle-lang data-i18n="langSwitchInline">English version</button>
+            </div>
+
+            <h1 class="profile-name" data-i18n="heroName">Nguyễn Hoàng Nam</h1>
+            <p class="profile-roles" data-i18n="heroRoles">Diễn giả quốc tế · Điều phối đào tạo · Khai vấn lãnh đạo</p>
+            <p class="profile-tagline" data-i18n="heroTagline">Thiết kế giải pháp đào tạo và triển khai bằng tiếng Việt lẫn tiếng Anh.</p>
+
+            <div class="profile-cta-row">
+              <a class="button button--primary" href="../danh-gia-khach-hang/">
+                <span data-i18n="ctaTestimonials">Xem đánh giá từ khách hàng</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="button button--outline-ink" href="../assets/docs/Nam-Nguyen-Facilitator-Profile-2026.pdf" download="Nam-Nguyen-Facilitator-Profile-2026.pdf">
+                <span data-i18n="ctaDownloadPdf">Tải hồ sơ PDF (2026)</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a class="button button--text" href="#tu-van" data-open-consult="Đào tạo doanh nghiệp">
+                <span data-i18n="ctaConsult">Liên hệ đào tạo &amp; tư vấn</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="profile-direct-meta">
+              <a class="profile-direct-item" href="tel:+84912081802">
+                <span data-i18n="labelPhone">Điện thoại</span>
+                <span>+84 912 08 18 02</span>
+              </a>
+              <a class="profile-direct-item" href="mailto:coachnamnguyen@gmail.com">
+                <span data-i18n="labelEmail">Email</span>
+                <span>coachnamnguyen@gmail.com</span>
+              </a>
+              <div class="profile-direct-item">
+                <span data-i18n="labelDelivery">Ngôn ngữ</span>
+                <span data-i18n="valueDelivery">Tiếng Việt &amp; Tiếng Anh</span>
+              </div>
+            </div>
           </div>
-          <div class="about-links">
-            <a class="button button--primary" href="/#he-sinh-thai">Khám phá các chương trình</a>
-            <a class="button button--text" href="https://web.facebook.com/speakbynamnguyen" target="_blank" rel="noopener noreferrer">Fanpage <span aria-hidden="true">↗</span></a>
-            <a class="button button--text" href="https://web.facebook.com/HuHaNa1508/" target="_blank" rel="noopener noreferrer">Facebook Nam Nguyễn <span aria-hidden="true">↗</span></a>
+
+          <figure class="profile-portrait-card">
+            <div class="profile-portrait-frame">
+              <img src="../assets/images/nam-nguyen.jpg" width="932" height="1400" alt="Chân dung Nguyễn Hoàng Nam, Nhà sáng lập S-PEAK" data-i18n-alt="portraitAlt">
+            </div>
+            <figcaption class="profile-portrait-caption">
+              <strong data-i18n="portraitCaptionLeft">Nhà sáng lập S-PEAK</strong>
+              <span data-i18n="portraitCaptionRight">TP. Hồ Chí Minh · Đào tạo song ngữ Việt – Anh</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="profile-metrics" aria-label="Số liệu kinh nghiệm đào tạo và khai vấn" data-i18n-aria="metricsAria">
+          <div class="profile-metric-cell">
+            <span class="profile-metric-value"><span data-i18n="metric1Num">14</span><em>+</em></span>
+            <p class="profile-metric-label" data-i18n="metric1Label">Năm kinh nghiệm</p>
           </div>
+          <div class="profile-metric-cell">
+            <span class="profile-metric-value"><span data-i18n="metric2Num">12.000</span><em>+</em></span>
+            <p class="profile-metric-label" data-i18n="metric2Label">Giờ đào tạo và điều phối</p>
+          </div>
+          <div class="profile-metric-cell">
+            <span class="profile-metric-value"><span data-i18n="metric3Num">1.400</span><em>+</em></span>
+            <p class="profile-metric-label" data-i18n="metric3Label">Giờ khai vấn chuyên nghiệp</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Professional Summary & International Credentials -->
+    <section class="section profile-summary-section" id="chuyen-mon">
+      <div class="container profile-summary-grid">
+        <div class="profile-summary-prose">
+          <p class="eyebrow" data-i18n="summaryEyebrow">Tổng quan năng lực</p>
+          <h2 data-i18n="summaryHeading">Tóm tắt chuyên môn</h2>
+          <div class="profile-prose-block">
+            <p data-i18n="summaryP1">Nguyễn Hoàng Nam là diễn giả quốc tế, chuyên gia điều phối đào tạo và khai vấn lãnh đạo. Anh từng chủ trì Hội nghị CHRO Series của HRM Asia và dẫn dắt các chương trình về lãnh đạo, bán hàng và giao tiếp cho tập đoàn đa quốc gia, doanh nghiệp khu vực và công ty khởi nghiệp.</p>
+            <p data-i18n="summaryP2">Kinh nghiệm xây dựng đội ngũ bán hàng, thiết kế quy trình có thể nhân rộng và phát triển hành trình khách hàng giúp Nam thiết kế chương trình sát công việc. Anh chuyển mục tiêu kinh doanh thành mục tiêu học tập, bài thực hành và hoạt động củng cố sau khóa học.</p>
+            <p data-i18n="summaryP3">Nam trực tiếp đào tạo bằng tiếng Việt lẫn tiếng Anh. Anh điều chỉnh nhịp độ và ví dụ theo từng nhóm, dẫn dắt thảo luận và phản hồi cụ thể để học viên cải thiện ngay lúc thực hành. Anh cũng đào tạo giảng viên, cố vấn lãnh đạo và khai vấn chuyển hóa.</p>
+          </div>
+          <div class="profile-highlight-note">
+            <p data-i18n="summaryCallout">Chủ trì Hội nghị CHRO Series của HRM Asia (2025–2026) và trực tiếp điều phối các chương trình phát triển lãnh đạo, bán hàng, thuyết trình tạo ảnh hưởng bằng cả tiếng Việt và tiếng Anh.</p>
+          </div>
+        </div>
+
+        <aside class="profile-credentials-ledger" aria-labelledby="credentials-heading">
+          <p class="eyebrow" data-i18n="credEyebrow">Chứng nhận quốc tế</p>
+          <h2 id="credentials-heading" data-i18n="credHeading">Chứng chỉ chuyên môn</h2>
+          <ul class="credential-list">
+            <li>
+              <strong class="credential-org" data-i18n="cred1Org">ICF (Liên đoàn Khai vấn Quốc tế)</strong>
+              <p class="credential-detail" data-i18n="cred1Detail">Cấp độ II (Level II)</p>
+            </li>
+            <li>
+              <strong class="credential-org" data-i18n="cred2Org">CCA (Certified Coaches Alliance)</strong>
+              <p class="credential-detail" data-i18n="cred2Detail">Chuyên gia khai vấn được chứng nhận</p>
+            </li>
+            <li>
+              <strong class="credential-org" data-i18n="cred3Org">CoachVille</strong>
+              <p class="credential-detail" data-i18n="cred3Detail">Chuyên gia khai vấn chuyên nghiệp (CV PCC). Anh đã khai vấn cho các nhà quản lý, lãnh đạo và CEO.</p>
+            </li>
+            <li>
+              <strong class="credential-org" data-i18n="cred4Org">DDI World</strong>
+              <p class="credential-detail" data-i18n="cred4Detail">Chuyên gia điều phối đào tạo được chứng nhận</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Training Design & Facilitation Methodology -->
+    <section class="section section--ink" id="phuong-phap">
+      <div class="container statement-grid">
+        <div class="statement-heading profile-method-heading">
+          <p class="eyebrow" data-i18n="methodEyebrow">Phương pháp triển khai</p>
+          <h2 data-i18n="methodHeading">Thiết kế và điều phối chương trình</h2>
+          <figure class="profile-method-media">
+            <img src="../assets/images/speak-event.jpg" width="1600" height="1067" alt="Nguyễn Hoàng Nam điều phối chương trình đào tạo thực hành" loading="lazy" data-i18n-alt="methodImgAlt">
+            <figcaption data-i18n="methodImgCaption">Speaking · Facilitation · Coaching in the Moment</figcaption>
+          </figure>
+        </div>
+
+        <div class="statement-body">
+          <p class="statement-lead" data-i18n="methodLead">Mỗi chương trình bắt đầu từ mục tiêu công việc thực tế của doanh nghiệp, đi qua tình huống mô phỏng tại lớp và phản hồi trực tiếp ngay lúc người học thực hành.</p>
+          <ol class="principle-list">
+            <li>
+              <span>01</span>
+              <div>
+                <h3 data-i18n="method1Title">Thiết kế giải pháp đào tạo</h3>
+                <p data-i18n="method1Desc">Nam làm rõ mục tiêu doanh nghiệp và các tình huống học viên thường gặp. Sau khi xác định hành vi cần thay đổi, anh thiết kế nội dung, bài thực hành và hoạt động sau đào tạo dựa trên những hành vi đó.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3 data-i18n="method2Title">Học tập dựa trên hoạt động (Activity-Based Learning, ABL)</h3>
+                <p data-i18n="method2Desc">Học viên làm việc nhóm, xử lý tình huống và thực hành mô phỏng dựa trên bối cảnh công việc. Họ kết nối kiến thức mới với kinh nghiệm sẵn có và luyện tập các hành vi có thể áp dụng trong công việc.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3 data-i18n="method3Title">Khai vấn trong lúc thực hành (Coaching in the Moment)</h3>
+                <p data-i18n="method3Desc">Nam quan sát và phản hồi cụ thể ngay khi học viên thực hành. Học viên điều chỉnh và thử lại tại chỗ để củng cố kỹ năng và tự tin hơn khi áp dụng.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Areas of Expertise & Professional Experience -->
+    <section class="section profile-capability-section" id="kinh-nghiem">
+      <div class="container">
+        <div class="profile-section-head">
+          <p class="eyebrow eyebrow--boxed" data-i18n="expAreasEyebrow">Năm mảng năng lực cốt lõi</p>
+          <h2 data-i18n="expAreasHeading">Lĩnh vực chuyên môn</h2>
+          <p data-i18n="expAreasSub">Thiết kế chương trình riêng theo nhu cầu tổ chức và triển khai trực tiếp bằng tiếng Việt hoặc tiếng Anh.</p>
+        </div>
+
+        <div class="expertise-matrix">
+          <article class="expertise-item expertise-item--lead">
+            <div>
+              <span class="expertise-tag" data-i18n="area1Tag">Song ngữ Việt – Anh</span>
+              <h3 data-i18n="area1Title">Diễn thuyết và điều phối song ngữ</h3>
+            </div>
+            <p data-i18n="area1Desc">Thuyết trình tạo ảnh hưởng, giao tiếp chuyên nghiệp và đào tạo bằng tiếng Việt lẫn tiếng Anh.</p>
+          </article>
+
+          <article class="expertise-item">
+            <span class="expertise-tag" data-i18n="area2Tag">Thiết kế chương trình</span>
+            <h3 data-i18n="area2Title">Thiết kế giải pháp đào tạo</h3>
+            <p data-i18n="area2Desc">Phân tích nhu cầu, thiết kế chương trình và phát triển giảng viên.</p>
+          </article>
+
+          <article class="expertise-item">
+            <span class="expertise-tag" data-i18n="area3Tag">Đội ngũ &amp; Quản trị</span>
+            <h3 data-i18n="area3Title">Lãnh đạo và quản lý</h3>
+            <p data-i18n="area3Desc">Phát triển năng lực quản lý và kỹ năng tạo động lực cho đội ngũ.</p>
+          </article>
+
+          <article class="expertise-item">
+            <span class="expertise-tag" data-i18n="area4Tag">Phát triển kinh doanh</span>
+            <h3 data-i18n="area4Title">Bán hàng</h3>
+            <p data-i18n="area4Desc">Bán hàng trực tiếp, bán hàng dựa trên mối quan hệ, kỹ năng giao tiếp qua điện thoại, đàm phán, lập kế hoạch bán hàng và chiến lược kinh doanh.</p>
+          </article>
+
+          <article class="expertise-item">
+            <span class="expertise-tag" data-i18n="area5Tag">Phát triển cá nhân &amp; Lãnh đạo</span>
+            <h3 data-i18n="area5Title">Khai vấn</h3>
+            <p data-i18n="area5Desc">Khai vấn chuyển hóa và khai vấn nâng cao hiệu suất.</p>
+          </article>
+        </div>
+
+        <div class="profile-experience-wrap">
+          <div class="experience-layout">
+            <div class="experience-intro">
+              <p class="eyebrow" data-i18n="careerEyebrow">Hành trình lãnh đạo &amp; sáng lập</p>
+              <h2 data-i18n="careerHeading">Kinh nghiệm làm việc</h2>
+              <p data-i18n="careerSub">Từ quản trị đào tạo và văn hóa doanh nghiệp tại các tập đoàn lớn đến sáng lập các tổ chức đào tạo và phát triển năng lực tại Việt Nam và khu vực.</p>
+            </div>
+
+            <ul class="experience-roster">
+              <li>
+                <div class="experience-org">
+                  <strong>S-PEAK</strong>
+                  <a href="https://s-peak.vn" target="_blank" rel="noopener noreferrer">www.s-peak.vn <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role1Desc">Nhà sáng lập nền tảng rèn luyện khả năng diễn đạt chân thực và giao tiếp chuyên nghiệp với tinh thần “Để nói hay – Hãy nói thật”.</p>
+                </div>
+              </li>
+              <li>
+                <div class="experience-org">
+                  <strong>LAS Education</strong>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role2Desc">Đồng sáng lập &amp; Giám đốc Chuyên môn</p>
+                </div>
+              </li>
+              <li>
+                <div class="experience-org">
+                  <strong>MDT Training</strong>
+                  <a href="https://www.mdttraining.vn" target="_blank" rel="noopener noreferrer">www.mdttraining.vn <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role3Desc">Giám đốc Điều hành. MDT được xếp trong Top 10 Công ty Đào tạo Lãnh đạo và Top 20 Công ty Đào tạo tại châu Á – Thái Bình Dương (APAC).</p>
+                </div>
+              </li>
+              <li>
+                <div class="experience-org">
+                  <strong>8A Education</strong>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role4Desc">Giám đốc Điều hành</p>
+                </div>
+              </li>
+              <li>
+                <div class="experience-org">
+                  <strong>SMBC Finance Corporation</strong>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role5Desc">Trưởng bộ phận Gắn kết Nhân viên &amp; Phát triển Văn hóa</p>
+                </div>
+              </li>
+              <li>
+                <div class="experience-org">
+                  <strong data-i18n="role6Org">ILA Việt Nam</strong>
+                </div>
+                <div class="experience-role">
+                  <p data-i18n="role6Desc">Quản lý Đào tạo &amp; Phát triển Tổ chức</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Selected Client Programmes (All 28 Verified Clients, 2014–2026) -->
+    <section class="section profile-clients-section" id="khach-hang">
+      <div class="container">
+        <div class="profile-section-head">
+          <p class="eyebrow" data-i18n="clientsEyebrow">Hồ sơ triển khai thực tế (2014–2026)</p>
+          <h2 data-i18n="clientsHeading">Các chương trình trọng điểm</h2>
+          <p data-i18n="clientsSub">28 tổ chức, tập đoàn đa quốc gia, ngân hàng và định chế giáo dục Nam đã trực tiếp thiết kế, điều phối hoặc chủ trì chương trình.</p>
+        </div>
+
+        <div class="clients-toolbar">
+          <div class="clients-filters" role="group" aria-label="Lọc chương trình theo mảng chuyên môn" data-i18n-aria="filterGroupAria">
+            <button class="filter-chip" type="button" data-domain-filter="all" aria-pressed="true">
+              <span data-i18n="filterAll">Tất cả</span>
+              <span class="filter-chip-count" data-filter-count>28</span>
+            </button>
+            <button class="filter-chip" type="button" data-domain-filter="speaking" aria-pressed="false">
+              <span data-i18n="filterSpeaking">Thuyết trình &amp; Điều phối</span>
+              <span class="filter-chip-count" data-filter-count>13</span>
+            </button>
+            <button class="filter-chip" type="button" data-domain-filter="leadership" aria-pressed="false">
+              <span data-i18n="filterLeadership">Lãnh đạo &amp; Quản lý</span>
+              <span class="filter-chip-count" data-filter-count>17</span>
+            </button>
+            <button class="filter-chip" type="button" data-domain-filter="sales" aria-pressed="false">
+              <span data-i18n="filterSales">Bán hàng &amp; Khách hàng</span>
+              <span class="filter-chip-count" data-filter-count>11</span>
+            </button>
+            <button class="filter-chip" type="button" data-domain-filter="coaching" aria-pressed="false">
+              <span data-i18n="filterCoaching">Khai vấn &amp; Giảng viên</span>
+              <span class="filter-chip-count" data-filter-count>8</span>
+            </button>
+          </div>
+
+          <div class="clients-search-wrap">
+            <input
+              class="clients-search-input"
+              type="search"
+              placeholder="Tìm khách hàng, năm, chủ đề..."
+              aria-label="Tìm kiếm khách hàng hoặc chủ đề đào tạo"
+              data-client-search
+              data-i18n-placeholder="searchPlaceholder"
+              data-i18n-aria="searchAria"
+            >
+          </div>
+        </div>
+
+        <div class="clients-ledger-shell">
+          <table class="clients-table" role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader" data-i18n="thClient">Khách hàng</th>
+                <th scope="col" role="columnheader" data-i18n="thPeriod">Giai đoạn</th>
+                <th scope="col" role="columnheader" data-i18n="thTopics">Chương trình và chủ đề đào tạo</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row" data-client-id="guc" data-domains="speaking leadership">
+                <td role="cell" class="client-col-name">GUC</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Kỹ năng thuyết trình trong kinh doanh dành cho lãnh đạo (Business Presentation Skills for Leaders)</td>
+              </tr>
+              <tr role="row" data-client-id="mcg" data-domains="leadership">
+                <td role="cell" class="client-col-name">Mitsubishi Chemical Groups</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Chương trình phát triển năng lực lãnh đạo hướng đến hiệu suất (Lead to Perform Program)</td>
+              </tr>
+              <tr role="row" data-client-id="brooks" data-domains="leadership">
+                <td role="cell" class="client-col-name">Brooks</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Ứng dụng AI để nâng cao hiệu suất (AI for Performance)</td>
+              </tr>
+              <tr role="row" data-client-id="visy" data-domains="sales">
+                <td role="cell" class="client-col-name">Visy Global Logistic</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Chương trình phát triển năng lực bán hàng (Sales Development Program)</td>
+              </tr>
+              <tr role="row" data-client-id="svp" data-domains="speaking leadership">
+                <td role="cell" class="client-col-name">SVP Worldwide</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Teamwork for Leadership (Giao tiếp, tạo động lực và hiệu suất đội nhóm)</td>
+              </tr>
+              <tr role="row" data-client-id="vsip" data-domains="leadership">
+                <td role="cell" class="client-col-name">VSIP Hải Phòng</td>
+                <td role="cell" class="client-col-period">2026</td>
+                <td role="cell" class="client-col-topics">Lãnh đạo 360 độ</td>
+              </tr>
+              <tr role="row" data-client-id="hrm-asia" data-domains="speaking leadership">
+                <td role="cell" class="client-col-name">HRM Asia</td>
+                <td role="cell" class="client-col-period">2025–2026</td>
+                <td role="cell" class="client-col-topics">Chủ trì Hội nghị CHRO Series</td>
+              </tr>
+              <tr role="row" data-client-id="fgl" data-domains="speaking coaching">
+                <td role="cell" class="client-col-name">FGL</td>
+                <td role="cell" class="client-col-period">2025–2026</td>
+                <td role="cell" class="client-col-topics">Confident Host, Chương trình điều phối chuyên nghiệp</td>
+              </tr>
+              <tr role="row" data-client-id="sca" data-domains="speaking coaching">
+                <td role="cell" class="client-col-name">Skin Coaching Academy</td>
+                <td role="cell" class="client-col-period">2025–2026</td>
+                <td role="cell" class="client-col-topics">Speak to Lead, Chương trình điều phối chuyên nghiệp</td>
+              </tr>
+              <tr role="row" data-client-id="abbott" data-domains="leadership">
+                <td role="cell" class="client-col-name">Abbott</td>
+                <td role="cell" class="client-col-period">2025</td>
+                <td role="cell" class="client-col-topics">Trí tuệ cảm xúc, tư duy phát triển</td>
+              </tr>
+              <tr role="row" data-client-id="fidt" data-domains="sales">
+                <td role="cell" class="client-col-name">FIDT</td>
+                <td role="cell" class="client-col-period">2025</td>
+                <td role="cell" class="client-col-topics">Ask to Win</td>
+              </tr>
+              <tr role="row" data-client-id="ocb" data-domains="sales">
+                <td role="cell" class="client-col-name">OCB</td>
+                <td role="cell" class="client-col-period">2025</td>
+                <td role="cell" class="client-col-topics">Kỹ năng bán hàng chuyên nghiệp cho phân khúc khách hàng ưu tiên</td>
+              </tr>
+              <tr role="row" data-client-id="aeon" data-domains="speaking leadership">
+                <td role="cell" class="client-col-name">AEON Mall</td>
+                <td role="cell" class="client-col-period">2025</td>
+                <td role="cell" class="client-col-topics">Phát triển đội ngũ nội bộ, kỹ năng thuyết trình tạo ảnh hưởng</td>
+              </tr>
+              <tr role="row" data-client-id="iwc" data-domains="leadership">
+                <td role="cell" class="client-col-name">IWC</td>
+                <td role="cell" class="client-col-period">2024–2026</td>
+                <td role="cell" class="client-col-topics">Lãnh đạo 360 độ, tư duy chiến lược, tư duy phản biện</td>
+              </tr>
+              <tr role="row" data-client-id="siemens" data-domains="leadership">
+                <td role="cell" class="client-col-name">Siemens Energy</td>
+                <td role="cell" class="client-col-period">2024–2025</td>
+                <td role="cell" class="client-col-topics">Quản lý dự án, Learning Fest, trí tuệ cảm xúc</td>
+              </tr>
+              <tr role="row" data-client-id="scgc" data-domains="speaking leadership coaching">
+                <td role="cell" class="client-col-name">Long Son Petrochemicals (SCGC)</td>
+                <td role="cell" class="client-col-period">2024–2025</td>
+                <td role="cell" class="client-col-topics">Chương trình phát triển năng lực lãnh đạo (giao tiếp lãnh đạo, khai vấn, tạo ảnh hưởng, trao quyền cho đội ngũ, quản trị thay đổi, ra quyết định, giải quyết xung đột và quản lý các bên liên quan)</td>
+              </tr>
+              <tr role="row" data-client-id="fpt" data-domains="speaking leadership">
+                <td role="cell" class="client-col-name">FPT Software</td>
+                <td role="cell" class="client-col-period">2024</td>
+                <td role="cell" class="client-col-topics">Thuyết trình tự tin, quản lý thời gian hiệu quả</td>
+              </tr>
+              <tr role="row" data-client-id="hitachi" data-domains="leadership sales">
+                <td role="cell" class="client-col-name">Hitachi</td>
+                <td role="cell" class="client-col-period">2024–2026</td>
+                <td role="cell" class="client-col-topics">Giao việc và trao quyền, hợp tác, đàm phán, quản lý dự án (cơ bản và nâng cao), trí tuệ cảm xúc</td>
+              </tr>
+              <tr role="row" data-client-id="hku" data-domains="leadership">
+                <td role="cell" class="client-col-name">Đại học Hồng Kông</td>
+                <td role="cell" class="client-col-period">2024</td>
+                <td role="cell" class="client-col-topics">Chương trình trí tuệ văn hóa, trải nghiệm và hòa nhập đa văn hóa, chương trình trải nghiệm lãnh đạo</td>
+              </tr>
+              <tr role="row" data-client-id="sunlife" data-domains="speaking sales">
+                <td role="cell" class="client-col-name">Sun Life Vietnam</td>
+                <td role="cell" class="client-col-period">2021–2024</td>
+                <td role="cell" class="client-col-topics">Nghệ thuật giao tiếp, nền tảng bán hàng, kỹ năng bán hàng nâng cao, bán hàng dựa trên mối quan hệ, quản lý các bên liên quan, thương hiệu cá nhân, trải nghiệm khách hàng, quản lý dữ liệu</td>
+              </tr>
+              <tr role="row" data-client-id="vietinbank" data-domains="sales">
+                <td role="cell" class="client-col-name">VietinBank</td>
+                <td role="cell" class="client-col-period">2019–2023</td>
+                <td role="cell" class="client-col-topics">Bán hàng dựa trên mối quan hệ, bán chéo và bán thêm, xử lý từ chối, quản lý hoạt động bán hàng</td>
+              </tr>
+              <tr role="row" data-client-id="vietinbank-jewelry" data-domains="sales">
+                <td role="cell" class="client-col-name">VietinBank Jewelry</td>
+                <td role="cell" class="client-col-period">2023–2025</td>
+                <td role="cell" class="client-col-topics">Lập kế hoạch và triển khai bán hàng dành cho lãnh đạo, kỹ năng đặt câu hỏi trong bán hàng, trải nghiệm khách hàng cao cấp</td>
+              </tr>
+              <tr role="row" data-client-id="hsbc" data-domains="speaking sales coaching">
+                <td role="cell" class="client-col-name">HSBC</td>
+                <td role="cell" class="client-col-period">2019–2025</td>
+                <td role="cell" class="client-col-topics">Kỹ năng thuyết trình, bán chéo và bán thêm, đàm phán theo hướng tư vấn, đào tạo giảng viên, điều phối chương trình CARE, kỹ năng gọi điện cho khách hàng ưu tiên, trải nghiệm khách hàng ưu tiên</td>
+              </tr>
+              <tr role="row" data-client-id="ninjavan" data-domains="speaking leadership coaching">
+                <td role="cell" class="client-col-name">Ninja Van</td>
+                <td role="cell" class="client-col-period">2023</td>
+                <td role="cell" class="client-col-topics">Chương trình phát triển lãnh đạo, quản lý con người và đội nhóm, thuyết trình tạo ảnh hưởng, lãnh đạo với trí tuệ cảm xúc, khai vấn trong đào tạo và phát triển (T&amp;D), đào tạo giảng viên</td>
+              </tr>
+              <tr role="row" data-client-id="expolanka" data-domains="leadership">
+                <td role="cell" class="client-col-name">Expolanka International</td>
+                <td role="cell" class="client-col-period">2022–2025</td>
+                <td role="cell" class="client-col-topics">Trí tuệ cảm xúc, quản lý con người và đội nhóm, phát triển nhân sự chủ chốt, phát triển lãnh đạo, làm việc trong đội ngũ hiệu suất cao (Working in a Winning Team)</td>
+              </tr>
+              <tr role="row" data-client-id="geocomply" data-domains="speaking leadership sales coaching">
+                <td role="cell" class="client-col-name">GeoComply</td>
+                <td role="cell" class="client-col-period">2022–2024</td>
+                <td role="cell" class="client-col-topics">Chương trình huấn luyện lãnh đạo chuyên sâu (Leadership Bootcamp), nói trước công chúng, quản lý đa dạng văn hóa, MBTI dành cho quản lý, kỹ năng khai vấn dành cho quản lý, kỹ năng đàm phán</td>
+              </tr>
+              <tr role="row" data-client-id="manabie" data-domains="sales coaching">
+                <td role="cell" class="client-col-name">Manabie</td>
+                <td role="cell" class="client-col-period">2020–2021</td>
+                <td role="cell" class="client-col-topics">Kỹ năng bán hàng qua điện thoại, MBTI, DISC, kỹ năng bán hàng trực tiếp</td>
+              </tr>
+              <tr role="row" data-client-id="ila" data-domains="speaking sales coaching">
+                <td role="cell" class="client-col-name">ILA Việt Nam</td>
+                <td role="cell" class="client-col-period">2014–2019</td>
+                <td role="cell" class="client-col-topics">Bán hàng dựa trên mối quan hệ, xử lý từ chối và khiếu nại, dịch vụ khách hàng, kỹ năng lắng nghe, quản lý thời gian, thuyết trình, MBTI, DISC, đào tạo giảng viên, kèm cặp, khai vấn</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="clients-empty" data-clients-empty hidden>
+            <p data-i18n="emptySearch">Không tìm thấy chương trình khớp với bộ lọc hiện tại.</p>
+            <button class="button button--outline-ink" type="button" data-clients-reset data-i18n="resetFilters">Xem lại toàn bộ 28 khách hàng</button>
+          </div>
+        </div>
+
+        <div class="clients-footer-bar">
+          <p class="clients-count-status" aria-live="polite" data-clients-status>Đang hiển thị 12 / 28 khách hàng &amp; chương trình</p>
+          <button class="button button--outline-ink" type="button" data-clients-expand aria-expanded="false" data-i18n="expandAllBtn">Xem đầy đủ 28 khách hàng (2014–2026)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5b. Activity photos (corporate training + S-PEAK classes) -->
+    <section class="section profile-activity-section" id="hinh-anh" aria-labelledby="activity-heading" data-activity>
+      <div class="container">
+        <div class="activity-head">
+          <div>
+            <p class="eyebrow" data-act-i18n="actEyebrow">Trên lớp học</p>
+            <h2 id="activity-heading" data-act-i18n="actHeading">Hình ảnh hoạt động</h2>
+          </div>
+          <p data-act-i18n="actSub">Các chương trình đào tạo doanh nghiệp và lớp S-PEAK do Nam trực tiếp điều phối.</p>
+        </div>
+
+        <div class="activity-filters" role="group" aria-label="Lọc ảnh theo loại chương trình" data-act-aria="actGroupAria">
+          <button class="activity-chip" type="button" data-act-filter="all" aria-pressed="true"><b data-act-i18n="actAll">Tất cả</b><span>20</span></button>
+          <button class="activity-chip" type="button" data-act-filter="corp" aria-pressed="false"><b data-act-i18n="actCorp">Đào tạo doanh nghiệp</b><span>12</span></button>
+          <button class="activity-chip" type="button" data-act-filter="speak" aria-pressed="false"><b data-act-i18n="actSpeak">Lớp S-PEAK</b><span>8</span></button>
+        </div>
+
+        <ul class="activity-grid">
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-visy-1b.webp"><img src="../assets/images/activity/corp-visy-1b-sm.webp" width="800" height="533" alt="Nam Nguyễn trao đổi với nhóm học viên Visy tại bàn thảo luận" data-alt-en="Nam Nguyen coaching a Visy team at their table" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Visy · Sales Development Program</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--wide" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-3.webp"><img src="../assets/images/activity/speak-class-3-sm.webp" width="800" height="533" alt="Nam Nguyễn quan sát học viên S-PEAK làm bài tại bàn" data-alt-en="Nam Nguyen watching S-PEAK learners work at their table" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-mcg-3.webp"><img src="../assets/images/activity/corp-mcg-3-sm.webp" width="800" height="533" alt="Nam Nguyễn đi giữa các bàn học viên MCG" data-alt-en="Nam Nguyen walking between MCG learner tables" loading="lazy" decoding="async"></button>
+                <figcaption><strong>MCG · Lead to Perform</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-dts-k1-1.webp"><img src="../assets/images/activity/speak-dts-k1-1-sm.webp" width="800" height="533" alt="Nam Nguyễn hướng dẫn học viên ngay tại bàn" data-alt-en="Nam Nguyen guiding a learner at her table" loading="lazy" decoding="async"></button>
+                <figcaption><strong>DARE TO S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--wide" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-chro-5.webp"><img src="../assets/images/activity/corp-chro-5-sm.webp" width="800" height="533" alt="Nam Nguyễn điều phối phiên thảo luận panel tại CHRO Series" data-alt-en="Nam Nguyen moderating the panel discussion at the CHRO Series" loading="lazy" decoding="async"></button>
+                <figcaption><strong>CHRO Series · Facilitator</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-1.webp"><img src="../assets/images/activity/speak-class-1-sm.webp" width="800" height="533" alt="Nam Nguyễn ngồi cùng bàn với học viên S-PEAK" data-alt-en="Nam Nguyen seated at a table with S-PEAK learners" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-visy-2.webp"><img src="../assets/images/activity/corp-visy-2-sm.webp" width="800" height="533" alt="Nam Nguyễn điều phối phần thảo luận cùng học viên Visy" data-alt-en="Nam Nguyen facilitating a discussion with Visy learners" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Visy · Sales Development Program</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--tall" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-tata-3.webp"><img src="../assets/images/activity/corp-tata-3-sm.webp" width="800" height="533" alt="Nam Nguyễn đeo micro đứng giữa hội trường học viên TATA Capital" data-alt-en="Nam Nguyen with a headset mic in a full TATA Capital training hall" loading="lazy" decoding="async"></button>
+                <figcaption><strong>TATA Capital · Learning &amp; Development Programme</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-4.webp"><img src="../assets/images/activity/speak-class-4-sm.webp" width="800" height="533" alt="Nam Nguyễn hướng dẫn nhóm học viên S-PEAK tại bàn" data-alt-en="Nam Nguyen guiding a group of S-PEAK learners at their table" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-chro-3.webp"><img src="../assets/images/activity/corp-chro-3-sm.webp" width="800" height="533" alt="Nam Nguyễn trao đổi với người tham dự tại bàn tròn CHRO Series" data-alt-en="Nam Nguyen talking with participants at a CHRO Series round table" loading="lazy" decoding="async"></button>
+                <figcaption><strong>CHRO Series · Facilitator</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--wide" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-pharmacity-2.webp"><img src="../assets/images/activity/corp-pharmacity-2-sm.webp" width="800" height="533" alt="Nam Nguyễn đứng lớp giữa vòng học viên Pharmacity" data-alt-en="Nam Nguyen teaching inside a circle of Pharmacity learners" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Pharmacity · HR Trusted Partner</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-dts-k3.webp"><img src="../assets/images/activity/speak-dts-k3-sm.webp" width="800" height="533" alt="Nam Nguyễn cùng học viên DARE TO S-PEAK tại Hà Nội" data-alt-en="Nam Nguyen with DARE TO S-PEAK learners in Hanoi" loading="lazy" decoding="async"></button>
+                <figcaption><strong>DARE TO S-PEAK · Hà Nội</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-mcg-6b.webp"><img src="../assets/images/activity/corp-mcg-6b-sm.webp" width="800" height="533" alt="Nam Nguyễn điều phối lớp Lead to Perform với các bàn học viên MCG" data-alt-en="Nam Nguyen facilitating Lead to Perform among MCG learner tables" loading="lazy" decoding="async"></button>
+                <figcaption><strong>MCG · Lead to Perform</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-2.webp"><img src="../assets/images/activity/speak-class-2-sm.webp" width="800" height="533" alt="Nam Nguyễn lắng nghe học viên S-PEAK trao đổi" data-alt-en="Nam Nguyen listening as S-PEAK learners discuss" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--wide" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-visy-3b.webp"><img src="../assets/images/activity/corp-visy-3b-sm.webp" width="800" height="533" alt="Nam Nguyễn chụp ảnh cùng các học viên Visy cuối chương trình" data-alt-en="Nam Nguyen with Visy learners at the end of the programme" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Visy · Sales Development Program</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-5.webp"><img src="../assets/images/activity/speak-class-5-sm.webp" width="800" height="533" alt="Nam Nguyễn góp ý cho học viên S-PEAK trong giờ thực hành" data-alt-en="Nam Nguyen giving feedback to S-PEAK learners during practice" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item activity-item--wide" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-chro-6.webp"><img src="../assets/images/activity/corp-chro-6-sm.webp" width="800" height="533" alt="Nam Nguyễn điều phối hội trường CHRO Series với các bàn tròn" data-alt-en="Nam Nguyen facilitating the CHRO Series ballroom of round tables" loading="lazy" decoding="async"></button>
+                <figcaption><strong>CHRO Series · Facilitator</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-pharmacity-1.webp"><img src="../assets/images/activity/corp-pharmacity-1-sm.webp" width="800" height="533" alt="Nam Nguyễn điều phối phần trình bày nhóm trong chương trình HR Trusted Partner của Pharmacity" data-alt-en="Nam Nguyen facilitating a group presentation in the Pharmacity HR Trusted Partner programme" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Pharmacity · HR Trusted Partner</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="speak">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/speak-class-6.webp"><img src="../assets/images/activity/speak-class-6-sm.webp" width="800" height="533" alt="Nam Nguyễn cùng học viên S-PEAK trong phòng học" data-alt-en="Nam Nguyen with S-PEAK learners in the classroom" loading="lazy" decoding="async"></button>
+                <figcaption><strong>S-PEAK</strong><span data-act-i18n="tagSpeak">Lớp S-PEAK</span></figcaption>
+              </figure>
+            </li>
+            <li class="activity-item" data-act-group="corp">
+              <figure>
+                <button type="button" data-full="../assets/images/activity/corp-visy-4b.webp"><img src="../assets/images/activity/corp-visy-4b-sm.webp" width="800" height="533" alt="Nam Nguyễn đứng lớp giữa phòng học Visy" data-alt-en="Nam Nguyen teaching in the Visy training room" loading="lazy" decoding="async"></button>
+                <figcaption><strong>Visy · Sales Development Program</strong><span data-act-i18n="tagCorp">Đào tạo doanh nghiệp</span></figcaption>
+              </figure>
+            </li>
+        </ul>
+      </div>
+    </section>
+
+    <dialog class="activity-lightbox" id="activity-lightbox" aria-label="Xem ảnh lớn" data-act-aria="actLightboxAria">
+      <div class="activity-lightbox-inner">
+        <img alt="">
+        <div class="activity-lightbox-bar">
+          <p data-act-caption></p>
+          <button type="button" data-act-prev aria-label="Ảnh trước" data-act-aria="actPrevAria">←</button>
+          <button type="button" data-act-next aria-label="Ảnh sau" data-act-aria="actNextAria">→</button>
+          <button type="button" data-act-close aria-label="Đóng" data-act-aria="actCloseAria">×</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- 6. S-PEAK Ecosystem Bridge -->
+    <section class="section profile-ecosystem-bridge" aria-labelledby="ecosystem-bridge-heading">
+      <div class="container">
+        <p class="eyebrow" id="ecosystem-bridge-heading" data-i18n="bridgeEyebrow">Hệ sinh thái S-PEAK</p>
+        <div class="bridge-grid">
+          <article class="bridge-book-card">
+            <img src="../assets/images/book-cover.webp" width="1030" height="1526" alt="Bìa sách S-PEAK! Biến chuyên môn thành sức ảnh hưởng của Nam Nguyễn" loading="lazy" data-i18n-alt="bridgeBookAlt">
+            <div>
+              <span class="expertise-tag" data-i18n="bridgeBookKicker">Tác giả sách S-PEAK!</span>
+              <h3 data-i18n="bridgeBookTitle">Biến chuyên môn thành sức ảnh hưởng</h3>
+              <p data-i18n="bridgeBookDesc">Cách xây dựng Signature Talk giúp chuyên gia truyền đạt giá trị, khẳng định vị thế và thu hút khách hàng chất lượng.</p>
+              <a class="button button--text" href="https://www.daretospeak.vn/sach/" target="_blank" rel="noopener noreferrer" data-i18n="bridgeBookLink">Khám phá cuốn sách ↗</a>
+            </div>
+          </article>
+
+          <div class="bridge-programs">
+            <a class="bridge-program-link" href="https://www.daretospeak.vn/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="bridgeProg1Tag">01 · Khóa học nền tảng</span>
+              <strong>DARE TO S-PEAK <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="bridge-program-link" href="https://www.daretospeak.vn/s-peak/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="bridgeProg2Tag">02 · Chương trình chuyên sâu</span>
+              <strong>S-PEAK Keynote Masterclass <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="bridge-program-link" href="#tu-van" data-open-consult="S-PEAK Signature Program">
+              <span data-i18n="bridgeProg3Tag">03 · Group Coaching</span>
+              <strong>S-PEAK Signature Program <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="bridge-program-link" href="#tu-van" data-open-consult="1-1 Coaching &amp; Mentoring">
+              <span data-i18n="bridgeProg4Tag">04 · Đồng hành riêng</span>
+              <strong>1-1 Coaching &amp; Mentoring <span aria-hidden="true">↗</span></strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="tu-van">
+      <div class="container final-cta-inner">
+        <p class="eyebrow" data-i18n="finalEyebrow">Kết nối cùng Nguyễn Hoàng Nam</p>
+        <h2 data-i18n="finalHeading">Trao đổi về chương trình đào tạo doanh nghiệp hoặc lộ trình S-PEAK.</h2>
+        <p data-i18n="finalDesc">Liên hệ trực tiếp để thiết kế chương trình đào tạo theo mục tiêu doanh nghiệp, mời diễn giả song ngữ, hoặc chọn điểm bắt đầu phù hợp trong hệ sinh thái S-PEAK.</p>
+        <div class="hero-actions hero-actions--center">
+          <a class="button button--primary" href="#tu-van" data-open-consult="Đào tạo doanh nghiệp" data-i18n="finalCtaPrimary">Gửi yêu cầu tư vấn</a>
+          <a class="button button--outline-light" href="../#he-sinh-thai" data-i18n="finalCtaPrograms">Khám phá hệ sinh thái S-PEAK</a>
         </div>
       </div>
     </section>
@@ -57,15 +745,52 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand brand--footer" href="/"><img class="brand-logo" src="../assets/images/speak-logo-crop.png" width="420" height="290" alt="S-PEAK"><span class="brand-note">Ecosystem</span></a>
-        <p>Nói điều bạn tin. Kết nối với người nghe. Tạo ảnh hưởng có ý nghĩa.</p>
+        <a class="brand brand--footer" href="../" aria-label="S-PEAK, về trang chủ" data-i18n-aria="brandAria">
+          <img class="brand-logo" src="../assets/images/speak-logo-crop.png" width="420" height="290" alt="S-PEAK">
+          <span class="brand-note">Ecosystem</span>
+        </a>
+        <p data-i18n="footerTagline">Nói điều bạn tin. Kết nối với người nghe. Tạo ảnh hưởng có ý nghĩa.</p>
         <address class="footer-contact">
           <a href="tel:+84912081802"><span>Hotline</span>0912 081 802</a>
           <a href="mailto:coachnamnguyen@gmail.com"><span>Email</span>coachnamnguyen@gmail.com</a>
         </address>
       </div>
+      <nav aria-label="Điều hướng cuối trang" data-i18n-aria="footerNavAria">
+        <a href="../#he-sinh-thai" data-i18n="navPrograms">Chương trình</a>
+        <a href="../#community" data-i18n="navPractice">Practice &amp; Mentoring</a>
+        <a href="../#resources" data-i18n="navResources">Sách &amp; Tài liệu</a>
+        <a href="#top" data-i18n="navAbout">About Nam Nguyễn</a>
+        <a href="https://web.facebook.com/speakbynamnguyen" target="_blank" rel="noopener noreferrer" data-i18n="navFanpage">Fanpage</a>
+        <a href="https://web.facebook.com/HuHaNa1508/" target="_blank" rel="noopener noreferrer" data-i18n="navFbNam">Facebook Nam Nguyễn</a>
+      </nav>
       <p class="footer-note">© 2026 S-PEAK · Nam Nguyễn</p>
     </div>
   </footer>
+
+  <dialog class="consult-dialog" id="consult-dialog" aria-labelledby="consult-title">
+    <form id="consult-form" method="post" novalidate>
+      <div class="consult-head">
+        <div>
+          <h2 id="consult-title" data-i18n="consultTitle">Nhận tư vấn &amp; liên hệ hợp tác</h2>
+        </div>
+        <button class="flyout-close" type="button" data-consult-close aria-label="Đóng hộp thoại" data-i18n-aria="consultCloseAria">×</button>
+      </div>
+      <label><span data-i18n="consultProgramLabel">Nội dung bạn quan tâm</span>
+        <select name="program" required>
+          <option value="" disabled selected data-i18n="consultProgramPlaceholder">Chọn nhu cầu tư vấn</option>
+          <option value="Đào tạo doanh nghiệp / Keynote &amp; Facilitation" data-i18n="consultOptCorp">Đào tạo doanh nghiệp / Keynote &amp; Facilitation</option>
+          <option value="Khóa học DARE TO S-PEAK" data-i18n="consultOptDare">Khóa học DARE TO S-PEAK</option>
+          <option value="Chương trình chuyên sâu S-PEAK Keynote Masterclass" data-i18n="consultOptMasterclass">Chương trình chuyên sâu S-PEAK Keynote Masterclass</option>
+          <option value="Group Coaching S-PEAK Signature Program" data-i18n="consultOptSignature">Group Coaching S-PEAK Signature Program</option>
+          <option value="1-1 Coaching &amp; Mentoring" data-i18n="consultOptOneOnOne">1-1 Coaching &amp; Mentoring</option>
+        </select>
+      </label>
+      <label><span data-i18n="consultNameLabel">Họ và tên</span><input name="name" type="text" autocomplete="name" required></label>
+      <label><span data-i18n="consultEmailLabel">Email</span><input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+      <label><span data-i18n="consultPhoneLabel">Số điện thoại</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <button class="button button--primary" type="submit" data-i18n="consultSubmit">Gửi thông tin</button>
+      <p class="consult-status" data-consult-status role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
 </body>
 </html>
