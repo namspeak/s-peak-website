@@ -1,102 +1,115 @@
-(() => {
+(function () {
   'use strict';
-  const data = window.BOOK_DEMO;
-  const $ = (id) => document.getElementById(id);
-  const money = (n) => new Intl.NumberFormat('vi-VN').format(n) + 'đ';
-  const textElement = (tag, text, className) => { const el = document.createElement(tag); el.textContent = text; if (className) el.className = className; return el; };
-  const toc = $('table-of-contents');
-  data.chapters.forEach((chapter, i) => {
-    const item = document.createElement('details');
-    if (i === 0) item.open = true;
-    const summary = document.createElement('summary');
-    summary.append(textElement('span', chapter.number, 'chapter-index'), textElement('span', chapter.title), textElement('span', '+', 'details-toggle'));
-    summary.lastChild.setAttribute('aria-hidden', 'true');
-    item.append(summary, textElement('p', chapter.description));
-    toc.append(item);
-  });
-  $('reader-notice').textContent = data.notice;
-  data.sample.forEach((section) => {
-    const el = document.createElement('section'); el.className = 'sample-section';
-    el.append(textElement('p', section.label, 'sample-label'), textElement('h3', section.title));
-    section.paragraphs.forEach((p) => el.append(textElement('p', p)));
-    $('sample-content').append(el);
-  });
+  var PRICE = 189000;
+  var D = window.SPEAK_DEMO || { toc: [], sample: [], readerNotice: '' };
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var money = function (n) { return n.toLocaleString('vi-VN') + 'đ'; };
 
-  const openers = new WeakMap();
-  function openDialog(dialog, opener) {
-    openers.set(dialog, opener || document.activeElement);
-    dialog.showModal(); document.body.classList.add('dialog-open');
-    const scroll = dialog.querySelector('.reader-scroll'); if (scroll) scroll.scrollTop = 0;
+  /* Dialogs */
+  function openDialog(id) {
+    var d = document.getElementById(id);
+    if (!d || typeof d.showModal !== 'function') return;
+    if (!d.open) d.showModal();
+    document.body.classList.add('dialog-open');
   }
-  document.querySelectorAll('[data-close-dialog]').forEach((button) => {
-    button.addEventListener('click', () => $(button.dataset.closeDialog).close());
+  function closeDialog(id) {
+    var d = document.getElementById(id);
+    if (d && d.open) d.close();
+  }
+  document.addEventListener('click', function (e) {
+    var o = e.target.closest('[data-open-dialog]');
+    if (o) { openDialog(o.getAttribute('data-open-dialog')); return; }
+    var c = e.target.closest('[data-close-dialog]');
+    if (c) { closeDialog(c.getAttribute('data-close-dialog')); return; }
+    if (e.target.tagName === 'DIALOG') e.target.close(); // click ra ngoài
   });
-  document.querySelectorAll('[data-open-dialog]').forEach((button) => {
-    button.addEventListener('click', () => {
-      const dialog = $(button.dataset.openDialog);
-      if (dialog && !dialog.open) openDialog(dialog, button);
-    });
-  });
-  document.querySelectorAll('dialog').forEach((dialog) => {
-    dialog.addEventListener('close', () => {
+  document.querySelectorAll('dialog').forEach(function (d) {
+    d.addEventListener('close', function () {
       if (!document.querySelector('dialog[open]')) document.body.classList.remove('dialog-open');
-      openers.get(dialog)?.focus();
     });
-    dialog.addEventListener('click', (event) => { if (event.target !== dialog) return; const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); });
   });
 
-  const previewForm = $('preview-form'); const previewButton = $('preview-submit');
-  previewForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!previewForm.reportValidity() || previewButton.disabled) return;
-    previewButton.disabled = true; previewButton.textContent = 'Đang mở bản đọc thử…';
-    $('preview-status').textContent = '';
-    window.setTimeout(() => {
-      previewButton.disabled = false; previewButton.replaceChildren(document.createTextNode('Nhận bản đọc thử '), textElement('span', '↗'));
-      previewButton.lastChild.setAttribute('aria-hidden', 'true');
-      openDialog($('reading-dialog'), previewButton);
-    }, 250);
-  });
-
-  const quantity = $('quantity'); const minus = $('quantity-minus'); const plus = $('quantity-plus');
-  function selectedQuantity() { const n = Number(quantity.value); return Number.isSafeInteger(n) && n >= 1 && n <= Math.floor(Number.MAX_SAFE_INTEGER / 150000) ? n : 1; }
-  function updateQuantity(normalize = false) {
-    const n = selectedQuantity(); if (normalize) quantity.value = String(n);
-    minus.disabled = n <= 1;
-    $('summary-quantity').textContent = '× ' + n;
-    $('subtotal').textContent = money(n * 150000);
-    $('order-total').replaceChildren(document.createTextNode(money(n * 150000) + ' '), textElement('small', '+ phí giao'));
+  /* Mục lục demo */
+  var toc = $('#table-of-contents');
+  if (toc) {
+    D.toc.forEach(function (g) {
+      var head = document.createElement('div'); head.className = 'toc-group';
+      var hp = document.createElement('span'); hp.textContent = g.part;
+      var ht = document.createElement('b'); ht.textContent = g.title;
+      head.appendChild(hp); head.appendChild(ht); toc.appendChild(head);
+      g.chapters.forEach(function (c) {
+        var row = document.createElement('div'); row.className = 'toc-item';
+        var part = document.createElement('span'); part.className = 'toc-part'; part.textContent = c[0];
+        var box = document.createElement('div');
+        var h = document.createElement('h3'); h.textContent = c[1];
+        var p = document.createElement('p'); p.textContent = c[2];
+        box.appendChild(h); box.appendChild(p); row.appendChild(part); row.appendChild(box); toc.appendChild(row);
+      });
+    });
   }
-  minus.addEventListener('click', () => { quantity.value = String(Math.max(1, selectedQuantity() - 1)); updateQuantity(true); });
-  plus.addEventListener('click', () => { quantity.value = String(selectedQuantity() + 1); updateQuantity(true); });
-  quantity.addEventListener('input', () => updateQuantity()); quantity.addEventListener('blur', () => updateQuantity(true)); updateQuantity(true);
 
-  const fields = [
-    { input: $('customer-name'), error: $('name-error'), validate: (v) => v.trim().length > 0, message: 'Vui lòng nhập họ tên người nhận.' },
-    { input: $('customer-phone'), error: $('phone-error'), validate: (v) => /^[+\d][\d\s().-]{7,24}$/.test(v.trim()) && (v.match(/\d/g) || []).length >= 8, message: 'Vui lòng kiểm tra số điện thoại nhận sách.' },
-    { input: $('customer-address'), error: $('address-error'), validate: (v) => v.trim().length > 0, message: 'Vui lòng nhập địa chỉ nhận sách.' }
-  ];
-  function validateField(field, force = false) {
-    const valid = field.validate(field.input.value);
-    if (force || field.input.getAttribute('aria-invalid') === 'true') { field.input.setAttribute('aria-invalid', String(!valid)); field.error.textContent = valid ? '' : field.message; }
-    return valid;
+  /* Đọc thử demo */
+  var sample = $('#sample-content');
+  if (sample) {
+    D.sample.forEach(function (b) {
+      var el = document.createElement(b.h ? 'h3' : 'p'); el.textContent = b.h || b.p; sample.appendChild(el);
+    });
   }
-  fields.forEach((field) => field.input.addEventListener('input', () => validateField(field)));
-  $('order-form').addEventListener('submit', (event) => {
-    event.preventDefault();
-    if ($('order-submit').disabled) return;
-    updateQuantity(true);
-    const validity = fields.map((field) => validateField(field, true));
-    if (validity.some((v) => !v)) { $('order-status').textContent = 'Vui lòng kiểm tra các mục được đánh dấu.'; fields[validity.indexOf(false)].input.focus(); return; }
-    $('order-status').textContent = '';
-    const n = selectedQuantity();
-    const rows = [ ['Người nhận', $('customer-name').value.trim()], ['Điện thoại', $('customer-phone').value.trim()], ['Địa chỉ', $('customer-address').value.trim()], ['Sách', data.title], ['Số lượng', String(n)], ['Tiền sách', money(n * 150000)], ['Phí giao', 'Chưa xác định'], ['Tổng cuối', 'Chưa xác định — cần phí giao'] ];
-    if ($('customer-note').value.trim()) rows.splice(3, 0, ['Ghi chú', $('customer-note').value.trim()]);
-    $('confirmation-details').replaceChildren();
-    rows.forEach(([label, value]) => { const row = document.createElement('div'); row.append(textElement('dt', label), textElement('dd', value)); $('confirmation-details').append(row); });
-    const orderDialog = $('order-dialog');
-    const originalOpener = openers.get(orderDialog) || $('order-submit');
-    if (orderDialog.open) orderDialog.close();
-    openDialog($('confirmation-dialog'), originalOpener);
-  });
+  var notice = $('#reader-notice'); if (notice) notice.textContent = D.readerNotice;
+  var pf = $('#preview-form');
+  if (pf) {
+    var pe = $('#preview-email'), ps = $('#preview-status');
+    pf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!pe.checkValidity()) { ps.className = 'form-status'; ps.textContent = 'Vui lòng nhập email hợp lệ.'; pe.focus(); return; }
+      ps.className = 'form-status ok'; ps.textContent = 'Đang mở bản đọc thử…';
+      openDialog('reading-dialog');
+    });
+  }
+
+  /* Đặt sách demo */
+  var qty = $('#quantity');
+  function getQty() { var n = parseInt(qty.value, 10); return isFinite(n) && n >= 1 ? Math.min(n, 999) : 1; }
+  function updateTotals() {
+    var n = getQty(), sub = n * PRICE;
+    $('#summary-quantity').textContent = '× ' + n;
+    $('#subtotal').textContent = money(sub);
+    $('#order-total').innerHTML = money(sub) + ' <small>+ phí giao</small>';
+  }
+  if (qty) {
+    $('#quantity-minus').addEventListener('click', function () { qty.value = Math.max(1, getQty() - 1); updateTotals(); });
+    $('#quantity-plus').addEventListener('click', function () { qty.value = getQty() + 1; updateTotals(); });
+    qty.addEventListener('input', updateTotals);
+    qty.addEventListener('blur', function () { qty.value = getQty(); updateTotals(); });
+    updateTotals();
+  }
+
+  var form = $('#order-form');
+  if (form) {
+    var rules = {
+      name: { id: 'customer-name', err: 'name-error', msg: 'Vui lòng nhập họ tên người nhận.', ok: function (v) { return v.trim().length >= 2; } },
+      phone: { id: 'customer-phone', err: 'phone-error', msg: 'Số điện thoại chưa hợp lệ (9–11 chữ số).', ok: function (v) { var d = v.replace(/[\s.\-()+]/g, ''); return /^\d{9,11}$/.test(d); } },
+      address: { id: 'customer-address', err: 'address-error', msg: 'Vui lòng nhập địa chỉ nhận sách.', ok: function (v) { return v.trim().length >= 6; } }
+    };
+    function check(k) {
+      var r = rules[k], el = document.getElementById(r.id), er = document.getElementById(r.err), good = r.ok(el.value);
+      el.setAttribute('aria-invalid', good ? 'false' : 'true'); er.textContent = good ? '' : r.msg; return good;
+    }
+    Object.keys(rules).forEach(function (k) { document.getElementById(rules[k].id).addEventListener('blur', function () { check(k); }); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var st = $('#order-status'), allOk = true, first = null;
+      Object.keys(rules).forEach(function (k) { if (!check(k)) { allOk = false; first = first || document.getElementById(rules[k].id); } });
+      if (!allOk) { st.className = 'form-status'; st.textContent = 'Vui lòng kiểm tra lại các trường được đánh dấu.'; first.focus(); return; }
+      st.textContent = '';
+      var n = getQty(), dl = $('#confirmation-details'); dl.textContent = '';
+      [['Người nhận', $('#customer-name').value.trim()], ['Điện thoại', $('#customer-phone').value.trim()],
+       ['Địa chỉ', $('#customer-address').value.trim()], ['Ghi chú', $('#customer-note').value.trim() || '—'],
+       ['Số lượng', n + ' cuốn'], ['Tiền sách', money(n * PRICE) + ' (+ phí giao)']].forEach(function (r) {
+        var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+        dt.textContent = r[0]; dd.textContent = r[1]; row.appendChild(dt); row.appendChild(dd); dl.appendChild(row);
+      });
+      closeDialog('order-dialog'); openDialog('confirmation-dialog');
+    });
+  }
 })();
