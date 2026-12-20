@@ -1,0 +1,132 @@
+/* Glassmorphism (bản thử): giữ tone xanh lá–cam, đổi bề mặt một số khối sang kính mờ.
+   Nạp SAU CÙNG. Gỡ dòng nạp file này là về giao diện hiện tại.
+   Chỉ dùng kính ở nơi phía sau có ảnh hoặc ánh màu; trình duyệt không hỗ trợ blur sẽ thấy nền đặc. */
+:root {
+  --glass-l-bg: rgba(255, 255, 255, .52);
+  --glass-l-line: rgba(255, 255, 255, .75);
+  --glass-l-shadow: 0 24px 60px -28px rgba(8, 71, 64, .45), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --glass-d-bg: rgba(255, 255, 255, .07);
+  --glass-d-line: rgba(255, 255, 255, .16);
+  --glass-d-shadow: 0 30px 70px -30px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .14);
+  --glass-blur: blur(18px) saturate(160%);
+}
+
+/* Nền đặc dự phòng khi trình duyệt không hỗ trợ backdrop-filter */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --glass-l-bg: rgba(255, 255, 255, .94); --glass-d-bg: rgba(20, 38, 35, .94); }
+}
+
+/* 1. Thanh menu khi cuộn */
+.site-header.is-scrolled,
+.site-header.is-menu-open,
+.site-header--subpage {
+  background: rgba(247, 245, 242, .55);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border-bottom-color: rgba(255, 255, 255, .6);
+  box-shadow: 0 10px 34px -18px rgba(8, 71, 64, .35);
+}
+
+/* 2. Hero trang chủ: ánh màu đậm hơn phía sau để kính có thứ để làm mờ */
+.hero {
+  background:
+    radial-gradient(38% 46% at 10% 18%, rgba(16, 168, 154, .30), transparent 70%),
+    radial-gradient(34% 42% at 92% 30%, rgba(255, 138, 53, .26), transparent 70%),
+    radial-gradient(30% 36% at 60% 96%, rgba(38, 176, 96, .18), transparent 70%),
+    var(--paper);
+}
+.hero .proof-chips li:not(.proof-chip-link),
+.profile-hero .proof-chips li {
+  background: var(--glass-l-bg);
+  border-color: var(--glass-l-line);
+  box-shadow: var(--glass-l-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.hero-orbit-note {
+  background: rgba(16, 168, 154, .55);
+  border-color: rgba(255, 255, 255, .55);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: 0 24px 50px -20px rgba(8, 71, 64, .55), inset 0 1px 0 rgba(255, 255, 255, .35);
+}
+.hero-image-wrap figcaption {
+  left: 18px;
+  right: auto;
+  bottom: 18px;
+  width: auto;
+  padding: 10px 18px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 999px;
+  background: rgba(8, 28, 26, .35);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+/* 3. Khối số liệu tối (About, trang Đánh giá) và ô điểm báo cáo */
+.profile-metrics {
+  background:
+    radial-gradient(40% 120% at 0% 0%, rgba(16, 168, 154, .55), transparent 70%),
+    radial-gradient(40% 120% at 100% 100%, rgba(255, 138, 53, .45), transparent 70%),
+    #0a1211;
+  overflow: hidden;
+}
+.profile-metric-cell {
+  margin: 10px;
+  border: 1px solid var(--glass-d-line);
+  border-radius: 16px;
+  background: var(--glass-d-bg);
+  box-shadow: var(--glass-d-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.proof-score {
+  background: var(--glass-d-bg);
+  border-color: var(--glass-d-line);
+  box-shadow: var(--glass-d-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.proof-scores {
+  background:
+    radial-gradient(32% 60% at 8% 20%, rgba(16, 168, 154, .45), transparent 70%),
+    radial-gradient(30% 60% at 92% 85%, rgba(255, 138, 53, .38), transparent 70%),
+    #0a1211;
+}
+
+/* 4. Thẻ lời giới thiệu đối tác (trang Đánh giá) */
+.t-partners {
+  background:
+    radial-gradient(30% 40% at 12% 30%, rgba(16, 168, 154, .42), transparent 70%),
+    radial-gradient(28% 40% at 88% 55%, rgba(255, 138, 53, .34), transparent 70%),
+    radial-gradient(26% 34% at 40% 95%, rgba(38, 176, 96, .26), transparent 70%),
+    var(--dots-dark), #0a1211;
+}
+.t-partner {
+  background: var(--glass-d-bg);
+  border-color: var(--glass-d-line);
+  box-shadow: var(--glass-d-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.t-partner-note {
+  background: rgba(255, 255, 255, .06);
+}
+
+/* Điện thoại: giảm độ mờ cho nhẹ máy */
+@media (max-width: 640px) {
+  :root { --glass-blur: blur(12px) saturate(150%); }
+  .profile-metric-cell { margin: 6px; }
+}
+
+/* Chữ mờ dần ở cuối thẻ đối tác: dùng mask thay vì phủ màu nền (nền giờ là kính trong suốt) */
+.t-partner-body [data-clamp]::after { display: none; }
+.t-partner-body [data-clamp]:not(.is-open):not(.is-fit) {
+  -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent);
+  mask-image: linear-gradient(180deg, #000 60%, transparent);
+}
+
+/* Thanh menu đủ đặc để không bị xám khi nằm trên khối tối */
+.site-header.is-scrolled,
+.site-header.is-menu-open,
+.site-header--subpage { background: rgba(247, 245, 242, .74); }
