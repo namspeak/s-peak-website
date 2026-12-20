@@ -1705,3 +1705,154 @@
 
 /* Heading xuống dòng cố định */
 .t-line{display:block}
+
+/* Carousel bài Facebook của học viên (thay cho dạng tường gạch) */
+.t-carousel { position: relative; }
+.t-carousel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: -4px 0 14px;
+}
+.t-carousel-count { color: var(--muted); font-size: .9rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.t-carousel-nav { display: flex; gap: 8px; }
+.t-carousel-btn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, opacity 160ms ease;
+}
+.t-carousel-btn:hover:not(:disabled) { background: #0e8a7d; border-color: #0e8a7d; color: #fff; }
+.t-carousel-btn:focus-visible { outline: 3px solid #3fb8a9; outline-offset: 2px; }
+.t-carousel-btn:disabled { opacity: .35; cursor: default; }
+
+.t-wall--carousel {
+  display: flex;
+  gap: 18px;
+  columns: auto;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 0;
+  padding: 4px 2px 18px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.t-wall--carousel:focus-visible { outline: 3px solid #3fb8a9; outline-offset: 4px; border-radius: 16px; }
+.t-wall--carousel .t-post {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 clamp(280px, 38%, 440px);
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: start;
+  border-radius: 18px;
+}
+.t-post-quote {
+  position: relative;
+  margin: 0;
+  padding: 20px 20px 16px 46px;
+  border-bottom: 1px solid var(--line);
+  background: #f3faf7;
+  min-height: calc(4 * 1.5em + 36px);
+}
+.t-post-quote::before {
+  position: absolute;
+  top: 10px;
+  left: 16px;
+  content: "\201C";
+  color: #ff8a35;
+  font-family: Anton, Impact, sans-serif;
+  font-size: 2.6rem;
+  line-height: 1;
+}
+.t-post-quote p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.t-wall--carousel .t-post button {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+.t-wall--carousel .t-post img {
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.t-wall--carousel .t-post button::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 34px 14px 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .96) 60%);
+  color: #0b7166;
+  content: "Bấm để đọc toàn bài ↗";
+  font-size: .82rem;
+  font-weight: 700;
+  text-align: center;
+}
+html[lang="en"] .t-wall--carousel .t-post button::after { content: "Click to read the full post ↗"; }
+.t-wall--carousel .t-post figcaption { margin-top: auto; padding: 12px 16px; font-size: .86rem; }
+
+@media (max-width: 860px) {
+  .t-wall--carousel .t-post { flex-basis: 62%; }
+}
+@media (max-width: 560px) {
+  .t-wall--carousel { gap: 12px; }
+  .t-wall--carousel .t-post { flex-basis: 85%; }
+  .t-post-quote { padding: 18px 16px 14px 40px; min-height: calc(5 * 1.5em + 32px); }
+  .t-post-quote p { font-size: .95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .t-wall--carousel { scroll-behavior: auto; }
+}
+
+/* Điều hướng bằng nút mũi tên hai bên thay cho thanh cuộn */
+.t-wall--carousel { scrollbar-width: none; -ms-overflow-style: none; }
+.t-wall--carousel::-webkit-scrollbar { display: none; }
+.t-carousel-bar { justify-content: flex-start; }
+.t-carousel-nav {
+  position: absolute;
+  z-index: 3;
+  top: 44px;
+  right: 0;
+  bottom: 18px;
+  left: 0;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+.t-carousel-btn {
+  width: 54px;
+  height: 54px;
+  border: 0;
+  background: #0e8a7d;
+  color: #fff;
+  font-size: 2rem;
+  box-shadow: 0 12px 28px -10px rgba(8, 71, 64, .6);
+  pointer-events: auto;
+}
+.t-carousel-btn[data-carousel-prev] { margin-left: -22px; }
+.t-carousel-btn[data-carousel-next] { margin-right: -22px; }
+.t-carousel-btn:hover:not(:disabled) { background: #084740; }
+.t-carousel-btn:disabled { opacity: 0; pointer-events: none; }
+@media (max-width: 1240px) {
+  .t-carousel-btn[data-carousel-prev] { margin-left: 4px; }
+  .t-carousel-btn[data-carousel-next] { margin-right: 4px; }
+}
+@media (max-width: 560px) {
+  .t-carousel-btn { width: 46px; height: 46px; font-size: 1.7rem; }
+}

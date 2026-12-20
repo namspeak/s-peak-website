@@ -130,7 +130,10 @@
     openNgocAnh: 'Open Ngoc Anh’s video on Google Drive',
     openThuyLinh: 'Open Thuy Linh’s video on Google Drive',
     postsHeading: 'What learners wrote on Facebook',
-    postsHint: 'Click an image to read it clearly. Posts are in Vietnamese.',
+    postsHint: 'Swipe or use the arrows to see more. Click an image to read the full post (in Vietnamese).',
+    carouselPrev: 'Previous post',
+    carouselNext: 'Next post',
+    carouselAria: 'Student posts on Facebook',
     viewPost: 'View original post ↗',
     tagMessage: 'Message',
     tagComment: 'Comments',
@@ -484,6 +487,46 @@
       // default vi
     }
   }
+
+  /* Carousel bài Facebook: nút ‹ ›, phím mũi tên, bộ đếm "3 / 16" */
+  document.querySelectorAll('[data-carousel]').forEach((root) => {
+    const track = root.querySelector('[data-carousel-track]');
+    const slides = [...track.querySelectorAll('[data-slide]')];
+    const count = root.querySelector('[data-carousel-count]');
+    const prev = root.querySelector('[data-carousel-prev]');
+    const next = root.querySelector('[data-carousel-next]');
+    if (!track || !slides.length) return;
+    const current = () => {
+      const left = track.getBoundingClientRect().left;
+      let best = 0, dist = Infinity;
+      slides.forEach((sl, i) => {
+        const d = Math.abs(sl.getBoundingClientRect().left - left);
+        if (d < dist) { dist = d; best = i; }
+      });
+      return best;
+    };
+    const go = (i) => {
+      const idx = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: slides[idx].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' });
+    };
+    const update = () => {
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      const i = atEnd ? slides.length - 1 : current();
+      if (count) count.textContent = (i + 1) + ' / ' + slides.length;
+      if (prev) prev.disabled = track.scrollLeft <= 2;
+      if (next) next.disabled = atEnd;
+    };
+    prev && prev.addEventListener('click', () => go(current() - 1));
+    next && next.addEventListener('click', () => go(current() + 1));
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+    });
+    let t = null;
+    track.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(update, 80); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
   applyLanguage(initialLang, false);
   window.addEventListener('load', checkClamps);
 })();
