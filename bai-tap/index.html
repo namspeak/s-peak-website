@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081c1a">
+  <title>Bài tập thực hành | S-PEAK!</title>
+  <meta name="description" content="Nhận file bài tập đi kèm sách S-PEAK! của Nam Nguyễn qua email.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="canonical" href="https://s-peak.vn/bai-tap/">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/sach/assets/fonts/fonts.css?v=4">
+  <link rel="stylesheet" href="/bai-tap/style.css?v=1">
+  <script src="/bai-tap/catalog.js?v=1" defer></script>
+  <script src="/bai-tap/app.js?v=1" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-in">
+    <a href="/sach/" aria-label="S-PEAK! - trang sách"><img src="/sach/assets/images/speak-logo.png" alt="S-PEAK! with Nam Nguyen" width="330" height="234"></a>
+    <a class="all" href="/bai-tap/?s=web" id="all-link" hidden>Tất cả bài tập</a>
+  </div></header>
+
+  <main>
+    <section class="get" id="get" hidden><div class="wrap get-grid">
+      <div class="intro">
+        <p class="chapter" id="ex-ch"></p>
+        <h1 id="ex-title"></h1>
+        <p class="lead" id="ex-desc"></p>
+        <p class="note">File PDF khổ A4: in ra để viết tay, hoặc điền trực tiếp trên máy tính.</p>
+      </div>
+      <div class="card">
+        <form id="lead-form" novalidate>
+          <h2>Nhận file qua email</h2>
+          <label for="f-name">Họ và tên</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-name"><p class="err" id="e-name"></p>
+          <label for="f-email">Email nhận file</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="150" required aria-describedby="e-email"><p class="err" id="e-email"></p>
+          <label for="f-phone">Số điện thoại / Zalo</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required aria-describedby="e-phone"><p class="err" id="e-phone"></p>
+          <label for="f-job">Bạn đang làm công việc gì?</label>
+          <select id="f-job" name="job" required aria-describedby="e-job">
+            <option value="">Chọn một mục</option>
+            <option>Coach</option><option>Trainer / Giảng viên</option><option>Consultant / Chuyên gia độc lập</option>
+            <option>Lãnh đạo / Quản lý</option><option>Chủ doanh nghiệp</option><option>Khác</option>
+          </select><p class="err" id="e-job"></p>
+          <label class="check"><input name="marketing" type="checkbox" value="yes"><span>Tôi muốn nhận thêm chia sẻ và thông tin chương trình từ S-PEAK. Tôi có thể ngừng nhận bất cứ lúc nào.</span></label>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">Gửi file cho tôi</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="small">S-PEAK dùng thông tin này để gửi file và hỗ trợ bạn làm bài tập. Trình duyệt ghi nhớ thông tin để bạn không phải điền lại ở bài sau.</p>
+        </form>
+
+        <div id="again" hidden>
+          <h2>Chào <span id="again-name"></span>!</h2>
+          <p>File sẽ được gửi tới <b id="again-email"></b>.</p>
+          <button type="button" id="again-send">Gửi file cho tôi</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <button type="button" class="link" id="again-change">Dùng thông tin khác</button>
+        </div>
+
+        <div id="done" hidden tabindex="-1">
+          <h2 id="done-title"></h2>
+          <p id="done-text"></p>
+          <a class="next" id="next" hidden></a>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="list" id="list" hidden><div class="wrap">
+      <h1>Bài tập thực hành</h1>
+      <p class="lead">Chọn bài bạn đang làm trong sách S-PEAK!. File sẽ được gửi tới email của bạn.</p>
+      <p class="missing" id="missing" hidden>Không tìm thấy bài tập trong đường link này. Bạn hãy chọn trong danh sách bên dưới.</p>
+      <div id="groups"></div>
+    </div></section>
+    <noscript><p class="wrap">Vui lòng bật JavaScript để nhận file bài tập.</p></noscript>
+  </main>
+
+  <footer><div class="wrap">
+    <a href="/sach/">Về cuốn sách S-PEAK!</a>
+    <a href="https://www.facebook.com/groups/2229172314505145" target="_blank" rel="noopener">Cộng đồng S-PEAK Mentoring &amp; Practice</a>
+    <a href="https://web.facebook.com/speakbynamnguyen" target="_blank" rel="noopener">Fanpage S-PEAK</a>
+  </div></footer>
+</body>
+</html>
